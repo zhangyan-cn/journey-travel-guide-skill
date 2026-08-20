@@ -1,0 +1,9 @@
+interface:
+  display_name: "Journey图文旅行攻略"
+  short_description: "将路线需求生成含地图、逐日配图、美食住宿的响应式HTML旅行攻略"
+  icon_large: "./assets/preview.png"
+  brand_color: "#163D2D"
+  default_prompt: "Use $journey-travel-guide to turn my route requirements into a complete illustrated HTML travel guide."
+policy:
+  allow_implicit_invocation: true
+

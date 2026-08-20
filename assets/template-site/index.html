@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="从郑州乘D232夕发朝至，游览宣城、桃花潭、查济、黄山、徽州古城、新安江山水画廊与屯溪的7天6晚图文攻略。">
+  <title>一夜火车向南｜皖南7天6晚图文旅行攻略</title>
+  <style>
+    :root {
+      --ink:#163d2d; --ink-2:#245a40; --paper:#f5f0e6; --paper-2:#fffdf7;
+      --text:#252821; --muted:#6c716a; --gold:#c39a4a; --line:#d8d0bf;
+      --shadow:0 18px 50px rgba(24,39,29,.14); --radius:26px;
+    }
+    *{box-sizing:border-box} html{scroll-behavior:smooth}
+    body{margin:0;background:var(--paper);color:var(--text);font-family:"Noto Serif SC","Songti SC","STSong",serif;line-height:1.8}
+    img{display:block;max-width:100%} a{color:inherit}
+    .sans{font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif}
+    .hero{min-height:86vh;position:relative;display:grid;align-items:end;background:url('assets/hero-rainy-wannan.png') center/cover no-repeat;color:#fff;overflow:hidden}
+    .hero:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(7,21,14,.82) 0%,rgba(7,21,14,.48) 48%,rgba(7,21,14,.08) 78%),linear-gradient(0deg,rgba(7,21,14,.78),transparent 52%)}
+    .hero-inner{position:relative;z-index:1;width:min(1120px,calc(100% - 40px));margin:0 auto;padding:80px 0 74px}
+    .eyebrow{display:inline-flex;align-items:center;gap:10px;padding:8px 14px;border:1px solid rgba(255,255,255,.45);border-radius:999px;background:rgba(15,45,30,.38);backdrop-filter:blur(8px);font:600 14px/1.2 "Noto Sans SC","PingFang SC",sans-serif;letter-spacing:.08em}
+    h1{max-width:780px;margin:22px 0 18px;font-size:clamp(44px,7vw,82px);line-height:1.06;letter-spacing:-.035em}
+    .hero-lead{max-width:660px;font-size:clamp(18px,2vw,24px);line-height:1.7;color:rgba(255,255,255,.92)}
+    .hero-meta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px;font:600 14px/1.3 "Noto Sans SC","PingFang SC",sans-serif}
+    .hero-meta span{padding:9px 13px;background:rgba(255,255,255,.14);border-radius:10px;backdrop-filter:blur(8px)}
+    .nav{position:sticky;top:0;z-index:20;background:rgba(245,240,230,.92);border-bottom:1px solid rgba(40,62,49,.12);backdrop-filter:blur(14px)}
+    .nav-inner{width:min(1120px,calc(100% - 30px));margin:auto;display:flex;gap:22px;overflow:auto;scrollbar-width:none;padding:13px 0;font:600 14px/1.2 "Noto Sans SC","PingFang SC",sans-serif;white-space:nowrap}
+    .nav a{text-decoration:none;color:#365243}.nav a:hover{color:var(--ink)}
+    main{width:min(1120px,calc(100% - 34px));margin:auto}
+    .intro{display:grid;grid-template-columns:1.15fr .85fr;gap:46px;align-items:start;padding:84px 0 64px}
+    .intro h2,.section-title{margin:0;color:var(--ink);font-size:clamp(32px,4.5vw,54px);line-height:1.2}
+    .intro p{font-size:19px;margin:24px 0 0}
+    .quote{padding:28px 30px;background:var(--ink);color:#fff;box-shadow:var(--shadow);transform:rotate(1deg);border-radius:4px 28px 4px 28px}
+    .quote strong{display:block;font-size:22px;margin-bottom:10px}.quote p{font-size:16px;margin:0;color:rgba(255,255,255,.84)}
+    .brush{display:inline-block;position:relative;z-index:0;color:#fff;padding:4px 14px;margin-bottom:14px;font:700 14px/1.4 "Noto Sans SC","PingFang SC",sans-serif;letter-spacing:.08em}
+    .brush:before{content:"";position:absolute;z-index:-1;inset:0 -7px;background:var(--ink-2);clip-path:polygon(2% 14%,98% 0,95% 88%,4% 100%,0 55%)}
+    .route-wrap{padding:18px 0 84px}
+    .route-card{position:relative;background:var(--paper-2);padding:42px;border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden}
+    .route-card:after{content:"";position:absolute;right:-70px;top:-95px;width:250px;height:250px;border:55px solid rgba(24,76,51,.06);border-radius:50%}
+    .route-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:8px;position:relative;margin-top:30px}
+    .route-grid:before{content:"";position:absolute;left:6%;right:6%;top:21px;height:3px;background:linear-gradient(90deg,var(--ink),var(--gold));z-index:0}
+    .stop{position:relative;z-index:1;text-align:center;font-family:"Noto Sans SC","PingFang SC",sans-serif}
+    .stop b{display:grid;place-items:center;width:44px;height:44px;margin:auto;border-radius:50%;background:var(--ink);color:#fff;border:6px solid var(--paper-2);box-shadow:0 0 0 2px var(--ink);font-size:13px}
+    .stop strong{display:block;margin-top:12px;font-size:15px}.stop small{display:block;color:var(--muted);line-height:1.45;margin-top:4px}
+    .route-map{position:relative;z-index:1;margin:34px 0 0}
+    .route-map-open{display:block;border-radius:20px;overflow:hidden}
+    .route-map img{width:100%;border-radius:20px;border:1px solid rgba(24,76,51,.12);box-shadow:0 16px 38px rgba(24,39,29,.11);transition:filter .25s ease}
+    .route-map-open:hover img{filter:saturate(1.05) contrast(1.02)}
+    .route-map figcaption{display:flex;justify-content:space-between;gap:24px;margin-top:12px;color:var(--muted);font:500 13px/1.6 "Noto Sans SC","PingFang SC",sans-serif}
+    .route-map figcaption strong{color:var(--ink)}
+    .map-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;text-decoration:none;padding:11px 16px;border-radius:12px;background:var(--ink);color:#fff;font:700 14px/1.2 "Noto Sans SC","PingFang SC",sans-serif}
+    .btn.alt{background:#e7dfcf;color:var(--ink)}
+    .days{padding:78px 0}.days-head{display:flex;align-items:end;justify-content:space-between;gap:30px;margin-bottom:42px}.days-head p{max-width:500px;margin:0;color:var(--muted)}
+    .day{display:grid;grid-template-columns:1fr 1fr;min-height:440px;margin:0 0 36px;background:var(--paper-2);box-shadow:var(--shadow);border-radius:var(--radius);overflow:hidden}
+    .day:nth-child(even) .day-photo{order:2}.day-photo{min-height:380px;position:relative;overflow:hidden}.day-photo img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}.day:hover .day-photo img{transform:scale(1.025)}
+    .day-photo:after{content:attr(data-caption);position:absolute;left:18px;bottom:16px;background:rgba(14,37,25,.76);color:#fff;padding:7px 11px;border-radius:9px;font:600 12px/1.2 "Noto Sans SC","PingFang SC",sans-serif;backdrop-filter:blur(8px)}
+    .day-copy{padding:40px 42px;display:flex;flex-direction:column;justify-content:center}
+    .day-kicker{color:var(--gold);font:800 14px/1.2 "Noto Sans SC","PingFang SC",sans-serif;letter-spacing:.1em}.day h3{margin:12px 0 14px;color:var(--ink);font-size:clamp(25px,3vw,36px);line-height:1.25}.day p{margin:0;color:#464b44}
+    .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}.chip{padding:6px 10px;border-radius:999px;background:#e8eee9;color:var(--ink);font:600 12px/1.2 "Noto Sans SC","PingFang SC",sans-serif}
+    .note{margin-top:20px;padding:14px 16px;border-left:4px solid var(--gold);background:#f3eddf;font-size:14px;color:#4e514b}
+    .feature{margin:54px 0 88px;display:grid;grid-template-columns:1.2fr .8fr;background:var(--ink);color:#fff;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+    .feature img{width:100%;height:100%;min-height:520px;object-fit:cover}.feature-copy{padding:50px 44px;align-self:center}.feature-copy h2{font-size:clamp(32px,4vw,50px);line-height:1.2;margin:0 0 20px}.food-list{display:grid;gap:12px;margin:24px 0 0;padding:0;list-style:none}.food-list li{padding:12px 0;border-bottom:1px solid rgba(255,255,255,.16)}.food-list strong{color:#f2c56f}
+    .stay{padding:78px 0}.stay-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:36px}.stay-card{padding:26px;background:var(--paper-2);border-radius:20px;box-shadow:0 12px 30px rgba(24,39,29,.08)}.stay-card b{font-size:23px;color:var(--ink)}.stay-card .price{font:800 28px/1.3 "Noto Sans SC","PingFang SC",sans-serif;color:var(--gold);margin:12px 0 8px}.stay-card p{font-size:14px;color:var(--muted);margin:0}
+    .toolbox{margin:30px 0 100px;padding:46px;background:#e9e1d2;border-radius:var(--radius);position:relative;overflow:hidden}.toolbox:before{content:"出发前收好";position:absolute;right:-8px;top:9px;color:rgba(24,61,45,.06);font-size:80px;font-weight:bold;white-space:nowrap}.toolbox h2{position:relative;color:var(--ink);font-size:36px;margin:0 0 26px}.tool-grid{position:relative;display:grid;grid-template-columns:repeat(2,1fr);gap:16px}.tool{padding:20px;background:rgba(255,255,255,.62);border-radius:16px}.tool strong{display:block;color:var(--ink);margin-bottom:6px}.tool p{margin:0;color:#50554e;font-size:15px}
+    footer{background:#102b20;color:rgba(255,255,255,.76);padding:46px 20px;text-align:center;font-family:"Noto Sans SC","PingFang SC",sans-serif;font-size:13px}footer strong{color:#fff}footer a{color:#fff}
+    .reveal{opacity:1;transform:none}
+    @media(max-width:840px){
+      .hero{min-height:72vh}.hero-inner{padding:80px 0 48px}.intro,.day,.feature{grid-template-columns:1fr}.quote{transform:none}.route-card{padding:30px 20px}.route-grid{grid-template-columns:1fr;gap:0;margin-left:4px}.route-grid:before{left:21px;right:auto;top:20px;bottom:20px;width:3px;height:auto}.stop{display:grid;grid-template-columns:44px 95px 1fr;align-items:center;text-align:left;gap:12px;padding:8px 0}.stop b{margin:0}.stop strong{margin:0}.stop small{margin:0}.route-map{margin:28px -8px 0}.route-map figcaption{display:block}.route-map figcaption span{display:block;margin-top:4px}.day:nth-child(even) .day-photo{order:0}.day-photo{min-height:280px}.day-copy{padding:32px 26px}.feature img{min-height:330px}.stay-grid{grid-template-columns:1fr 1fr}.tool-grid{grid-template-columns:1fr}
+    }
+    @media(max-width:520px){h1{font-size:44px}.hero-lead{font-size:17px}.nav-inner{gap:16px}.intro{padding-top:58px}.days{padding-top:54px}.days-head{display:block}.days-head p{margin-top:14px}.stay-grid{grid-template-columns:1fr}.toolbox{padding:32px 22px}.feature-copy{padding:36px 26px}.map-actions .btn{width:100%}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}.day-photo img{transition:none}}
+  </style>
+</head>
+<body>
+  <header class="hero" id="top">
+    <div class="hero-inner">
+      <span class="eyebrow">郑州出发 · D232夕发朝至 · 7天6晚</span>
+      <h1>一夜火车向南<br>去皖南看诗山、云海与新安江</h1>
+      <p class="hero-lead">从李白笔下的敬亭山开始，穿过桃花潭与查济古村，在黄山云海之上行走，最后坐船进入新安江的水墨长卷。</p>
+      <div class="hero-meta"><span>宣城住2晚</span><span>汤口住2晚</span><span>歙县住1晚</span><span>屯溪住1晚</span><span>住宿≤300元/晚</span></div>
+    </div>
+  </header>
+
+  <nav class="nav sans" aria-label="页面导航"><div class="nav-inner">
+    <a href="#route">路线</a><a href="#days">每日行程</a><a href="#food">吃什么</a><a href="#stay">住哪里</a><a href="#tips">出发前</a><a href="#sources">信息来源</a>
+  </div></nav>
+
+  <main>
+    <section class="intro reveal">
+      <div><span class="brush">为什么是皖南</span><h2>这不是一条赶景点的路线，而是一段由北向南逐渐进入山水的旅程。</h2><p>晚上从郑州上车，清晨到宣城。第一天还有完整的白昼，之后一路向南，不经过绩溪，也不反复折返。诗山、古村、奇峰、江水和徽州味道，被串成一条清晰的线。</p></div>
+      <aside class="quote"><strong>路线的取舍很明确</strong><p>桃花潭与查济安排一天拼车往返；黄山留出两晚，避免登山当天拖着行李赶夜车；新安江游船结束后再到屯溪收尾，让最后一晚轻松下来。</p></aside>
+    </section>
+
+    <section class="route-wrap reveal" id="route">
+      <span class="brush">路线速览</span><h2 class="section-title">郑州 → 宣城 → 黄山 → 歙县 → 新安江 → 屯溪</h2>
+      <div class="route-card">
+        <div class="route-grid">
+          <div class="stop"><b>D1</b><strong>宣城</strong><small>敬亭山<br>老街夜色</small></div>
+          <div class="stop"><b>D2</b><strong>泾县</strong><small>桃花潭<br>查济古村</small></div>
+          <div class="stop"><b>D3</b><strong>汤口</strong><small>动车转专线<br>山脚休整</small></div>
+          <div class="stop"><b>D4</b><strong>黄山</strong><small>云谷上<br>玉屏下</small></div>
+          <div class="stop"><b>D5</b><strong>歙县</strong><small>徽州古城<br>渔梁古坝</small></div>
+          <div class="stop"><b>D6</b><strong>深渡</strong><small>新安江游船<br>屯溪夜游</small></div>
+          <div class="stop"><b>D7</b><strong>返程</strong><small>老街早餐<br>黄山北站</small></div>
+        </div>
+        <figure class="route-map">
+          <a class="route-map-open" href="assets/wannan-route-map.png" target="_blank" rel="noopener" aria-label="打开高清皖南路线地图">
+            <img src="assets/wannan-route-map.png" alt="从宣城经桃花潭、查济、黄山、徽州古城、新安江山水画廊至屯溪的皖南七天六晚静态路线地图；节点配有亭、古桥、黄山峰林、牌坊、游船和老街屋脊图标">
+          </a>
+          <figcaption><strong>按真实经纬度关系重新绘制的旅行示意图</strong><span>点击可查看高清大图；点位参考 Google Maps，出发前请核对实时交通。</span></figcaption>
+        </figure>
+        <div class="map-actions">
+          <a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&amp;origin=%E5%AE%A3%E5%9F%8E%E7%AB%99&amp;destination=%E9%BB%84%E5%B1%B1%E5%8C%97%E7%AB%99&amp;waypoints=%E6%A1%83%E8%8A%B1%E6%BD%AD%E9%A3%8E%E6%99%AF%E5%8C%BA%7C%E6%9F%A5%E6%B5%8E%E5%8F%A4%E6%9D%91%7C%E9%BB%84%E5%B1%B1%E9%A3%8E%E6%99%AF%E5%8C%BA%7C%E5%BE%BD%E5%B7%9E%E5%8F%A4%E5%9F%8E%7C%E6%B7%B1%E6%B8%A1%E9%95%87%7C%E5%B1%AF%E6%BA%AA%E8%80%81%E8%A1%97">在谷歌地图查看空间路线 ↗</a>
+          <a class="btn alt" target="_blank" rel="noopener" href="https://www.12306.cn/">打开12306核对车次 ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="days" id="days">
+      <div class="days-head reveal"><div><span class="brush">行程节奏</span><h2 class="section-title">每天只解决一个核心体验</h2></div><p>图像为原创场景化配图，用于呈现皖南的雨、雾、山水和徽州饮食氛围；具体景观以实际天气与现场为准。</p></div>
+
+      <article class="day reveal"><div class="day-photo" data-caption="D1 · 宣城"><img src="assets/jingting-morning.png" alt="敬亭山清晨竹林、石阶、古亭与远处薄雾山色"></div><div class="day-copy"><span class="day-kicker">DAY 01 · 江南诗山</span><h3>清晨抵达宣城，先去李白独坐的敬亭山</h3><p>D232抵达后先寄存行李。上午登敬亭山，下午沿旅游公交T1线串联宣城博物馆、宛陵湖、谢朓楼与北门老街。傍晚找一家本地菜馆，以水阳三宝和宣城锅巴作为皖南第一餐。</p><div class="chips"><span class="chip">轻松步行</span><span class="chip">住宣城</span><span class="chip">160–260元</span></div><div class="note">敬亭山约2.5–3小时；若夜车休息不好，就缩短登山路线，把体力留给后半程。</div></div></article>
+
+      <article class="day reveal"><div class="day-photo" data-caption="D2 · 桃花潭与查济"><img src="assets/xinan-river.png" alt="晨雾中的皖南水岸村落与小船"></div><div class="day-copy"><span class="day-kicker">DAY 02 · 水边古村</span><h3>桃花潭的水，查济古村的晚风</h3><p>早晨从宣城拼车或包车前往桃花潭，在古渡、水面与老屋之间慢走；午后进入查济，沿溪流、石桥、祠堂和窄巷寻找生活气息。下午四点后的斜阳最适合拍白墙与木门。</p><div class="chips"><span class="chip">建议拼车</span><span class="chip">早出晚归</span><span class="chip">继续住宣城</span></div><div class="note">这是全程唯一明显的横向绕行段。2–4人包车最省心，公共班车班次少，务必提前确认。</div></div></article>
+
+      <article class="day reveal"><div class="day-photo" data-caption="D3 · 前往汤口"><img src="assets/tangkou-arrival.png" alt="雨后汤口进山公路、景区接驳车与云雾中的黄山峰林"></div><div class="day-copy"><span class="day-kicker">DAY 03 · 向山而行</span><h3>从宣城坐向黄山，下午在汤口慢下来</h3><p>乘动车到黄山北站，再换景区专线前往汤口。下午不安排高强度景点：天气好可去翡翠谷，否则就在寨西换乘中心附近休整，准备雨衣、防滑鞋、饮水与简餐。</p><div class="chips"><span class="chip">铁路＋专线</span><span class="chip">住汤口</span><span class="chip">180–280元</span></div><div class="note">订房重点不是装修，而是离换乘中心多远、是否免费接送、能否寄存行李。</div></div></article>
+
+      <article class="day reveal"><div class="day-photo" data-caption="D4 · 黄山云海"><img src="assets/huangshan-clouds.png" alt="黄山松、花岗岩峰林和云海日出"></div><div class="day-copy"><span class="day-kicker">DAY 04 · 山在云上</span><h3>云谷上、玉屏下，把完整一天留给黄山</h3><p>从云谷索道上山，经始信峰、北海、排云亭、飞来石、光明顶、鳌鱼峰与迎客松，再由玉屏索道下山。普通体力不要同时挑战完整西海大峡谷、天都峰和前后山主线。</p><div class="chips"><span class="chip">7–9小时</span><span class="chip">较高强度</span><span class="chip">继续住汤口</span></div><div class="note">黄山天气变化很快。小雨未必是坏事，流动的雾往往比万里晴空更接近水墨意境。</div></div></article>
+
+      <article class="day reveal"><div class="day-photo" data-caption="D5 · 徽州古城"><img src="assets/huizhou-ancient-city.png" alt="雨后徽州古城的石牌坊、马头墙与青石板老街"></div><div class="day-copy"><span class="day-kicker">DAY 05 · 徽州烟火</span><h3>离开黄山，去徽州古城吃一条臭鳜鱼</h3><p>上午从汤口乘班车到歙县。下午依次游许国石坊、斗山街与古城墙，傍晚前往渔梁古坝听练江水声。晚餐安排臭鳜鱼、毛豆腐、刀板香与石头粿。</p><div class="chips"><span class="chip">古城漫步</span><span class="chip">住歙县</span><span class="chip">160–260元</span></div><div class="note">一个人点臭鳜鱼要先问重量、单价和总价，优先选小规格，避免一条鱼吃不完。</div></div></article>
+
+      <article class="day reveal"><div class="day-photo" data-caption="D6 · 新安江"><img src="assets/xinan-river.png" alt="新安江晨雾、徽派村落与游船"></div><div class="day-copy"><span class="day-kicker">DAY 06 · 水墨长卷</span><h3>从深渡码头坐船进入新安江山水画廊</h3><p>从歙县赶上午较早的游船。船离岸后，两侧青山、白墙黛瓦与水面倒影缓慢展开。午餐吃深渡包袱饺或河鲜，下午返回歙县再去屯溪，晚上步行串联老街与黎阳in巷。</p><div class="chips"><span class="chip">游船约3小时</span><span class="chip">住屯溪</span><span class="chip">180–280元</span></div><div class="note">游船班次受季节和客流影响，建议前一天确认；赶早班船时，网约车通常比等班车稳妥。</div></div></article>
+
+      <article class="day reveal"><div class="day-photo" data-caption="D7 · 屯溪返程"><img src="assets/huizhou-food.png" alt="徽州菜餐桌上的红烧鱼、毛豆腐、烧饼和时蔬"></div><div class="day-copy"><span class="day-kicker">DAY 07 · 带走徽州味</span><h3>在屯溪吃完一只烧饼，坐车回郑州</h3><p>早晨不再购买门票。沿老街买黄山烧饼、徽墨酥、黄山毛峰或祁门红茶，再前往黄山北站。优先选直达；如在合肥南换乘，建议预留不少于45分钟。</p><div class="chips"><span class="chip">轻松收尾</span><span class="chip">黄山北站</span><span class="chip">返程日</span></div><div class="note">从屯溪到黄山北站预留30–45分钟车程，并在发车前至少一小时离开住宿地。</div></div></article>
+    </section>
+
+    <section class="feature reveal" id="food"><img src="assets/huizhou-food.png" alt="徽州特色菜肴组合"><div class="feature-copy"><span class="brush">吃什么</span><h2>不是只有臭鳜鱼，皖南的味道藏在发酵、火腿与山笋里。</h2><p>第一口臭鳜鱼往往先闻到发酵气息，入口却是紧实鲜香。毛豆腐煎到表面微焦，配辣酱最合适；刀板香与笋干吸收油脂后，则是很典型的徽州家常味。</p><ul class="food-list"><li><strong>宣城：</strong>水阳三宝、鸭脚包、宣城锅巴</li><li><strong>黄山与歙县：</strong>臭鳜鱼、毛豆腐、刀板香、问政山笋</li><li><strong>深渡：</strong>包袱饺、河鲜、笋干烧肉</li><li><strong>屯溪：</strong>黄山烧饼、石头粿、徽州馄饨</li></ul></div></section>
+
+    <section class="stay" id="stay"><span class="brush">住哪里</span><h2 class="section-title">把每晚预算稳稳压在300元以内</h2><div class="stay-grid">
+      <div class="stay-card"><b>宣城 · 2晚</b><div class="price">¥160–260</div><p>宣城站、国购广场或宛陵湖附近；方便D232抵达、寄存行李和次日出城。</p></div>
+      <div class="stay-card"><b>汤口 · 2晚</b><div class="price">¥180–280</div><p>寨西换乘中心步行10分钟内；重点确认景区接送与行李寄存。</p></div>
+      <div class="stay-card"><b>歙县 · 1晚</b><div class="price">¥160–260</div><p>徽州古城南门或练江附近；傍晚逛古城、第二天去深渡都方便。</p></div>
+      <div class="stay-card"><b>屯溪 · 1晚</b><div class="price">¥180–280</div><p>老街或黎阳in巷外围；比核心街区安静，步行仍可到夜游区域。</p></div>
+    </div></section>
+
+    <section class="toolbox reveal" id="tips"><h2>出发前收好</h2><div class="tool-grid">
+      <div class="tool"><strong>预算</strong><p>两人合住约2600–3800元/人；单人独住约3100–4600元。五一、十一需显著上调住宿预算。</p></div>
+      <div class="tool"><strong>黄山预约</strong><p>提前在“黄山旅游官方平台”预约门票、进山方向和索道；身份证信息必须一致。</p></div>
+      <div class="tool"><strong>地图使用</strong><p>谷歌地图适合查看空间位置；中国大陆公交和铁路班次可能不完整，实际车次以12306及当地客运平台为准。</p></div>
+      <div class="tool"><strong>天气策略</strong><p>出发前三天查看黄山预报。雨衣优于雨伞；山上温度通常明显低于山下。</p></div>
+      <div class="tool"><strong>桃花潭交通</strong><p>桃花潭—查济当天优先找拼车或包车，确认车辆是否包含等候时间与返程。</p></div>
+      <div class="tool"><strong>游船班次</strong><p>新安江游船并非全天随到随走，前一晚确认开船时间，提前到深渡码头。</p></div>
+    </div></section>
+  </main>
+
+  <footer id="sources"><strong>皖南7天6晚图文攻略</strong><br>原创配图由AI生成，作为旅行氛围与版式素材，不替代景点实况。票价、开放时间和班次请在出发前复核。<br><a href="https://jtj.xuancheng.gov.cn/News/show/1696637.html" target="_blank" rel="noopener">宣城旅游公交</a> · <a href="https://www.huangshan.gov.cn/zwgk/public/6615714/12046082.html" target="_blank" rel="noopener">黄山市旅游交通</a> · <a href="https://hsgwh.huangshan.gov.cn/zwgk/public/6617641/11062588.html" target="_blank" rel="noopener">黄山票务信息</a></footer>
+
+</body>
+</html>

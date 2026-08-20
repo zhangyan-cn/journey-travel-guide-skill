@@ -1,0 +1,43 @@
+{
+  "trip": {
+    "title": "[路线名称]",
+    "origin": "[出发城市]",
+    "start_date": "[YYYY-MM-DD或月份]",
+    "duration_days": 7,
+    "duration_nights": 6,
+    "arrival_transport": "[指定车次/航班/自驾]",
+    "return_city": "[返程城市或与出发地相同]"
+  },
+  "preferences": {
+    "must_visit": ["[景点A]", "[景点B]"],
+    "optional": ["[备选景点]"],
+    "exclude": ["[不去或已经去过的地点]"],
+    "food": ["[当地菜A]", "[小吃B]"],
+    "pace": "[轻松/适中/高强度]",
+    "travelers": "[人数、老人、儿童等]"
+  },
+  "stay": {
+    "max_per_night_cny": 300,
+    "room_type": "[单间/双床/家庭房]",
+    "location_priority": "[车站、换乘中心、老城外围等]"
+  },
+  "days": [
+    {
+      "day": 1,
+      "base": "[住宿城市]",
+      "core_experience": "[当天唯一核心体验]",
+      "stops": ["[节点1]", "[节点2]"],
+      "transport": "[铁路/公交/包车/步行/游船]",
+      "visual_anchor": "[当天独有的建筑或风景]",
+      "image_filename": "d1-[place].png",
+      "risk_to_verify": "[班次、天气、预约或开放条件]"
+    }
+  ],
+  "sources": [
+    {
+      "type": "[官方景区/铁路/地图/参考文章]",
+      "url": "[链接]",
+      "checked_on": "[YYYY-MM-DD]"
+    }
+  ]
+}
