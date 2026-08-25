@@ -1,0 +1,1433 @@
+<?xml version='1.0' encoding='UTF-8' standalone='yes' ?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2">
+  <Document id="TbuluKmlVersion2">
+    <name><![CDATA[牛王寨蝴蝶线]]>
+    </name>
+    <description><![CDATA[走完蝴蝶线算是牛王寨毕业了吧]]>
+    </description>
+    <snippet><![CDATA[通过“两步路”生成，http://www.2bulu.com]]>
+    </snippet>
+    <author><![CDATA[姜汤不驱寒]]>
+    </author>
+    <ExtendedData>
+      <Data name="TrackId">
+        <value>75709927</value>
+      </Data>
+      <Data name="TrackTypeId">
+        <value>8</value>
+      </Data>
+      <Data name="SportTypeId">
+        <value>18</value>
+      </Data>
+      <Data name="OperationType">
+        <value>1</value>
+      </Data>
+      <Data name="TrackTags">
+        <value>徒步</value>
+      </Data>
+      <Data name="BeginTime">
+        <value>1764978946000</value>
+      </Data>
+      <Data name="EndTime">
+        <value>1765003961000</value>
+      </Data>
+      <Data name="TimeUsed">
+        <value>25015000</value>
+      </Data>
+      <Data name="PauseTime">
+        <value>2163599</value>
+      </Data>
+      <Data name="PosStartName">
+        <value>柯坦镇虎洞村新时代文明实践站</value>
+      </Data>
+      <Data name="PosEndName">
+        <value>柯坦镇虎洞村新时代文明实践站</value>
+      </Data>
+      <Data name="ProductVersion">
+        <value>and_8.0.8</value>
+      </Data>
+      <Data name="StartDistrictId">
+        <value>0</value>
+      </Data>
+      <Data name="EndDistrictId">
+        <value>35067</value>
+      </Data>
+      <Data name="CreaterId">
+        <value>62555221</value>
+      </Data>
+      <Data name="CreaterName">
+        <value>姜汤不驱寒</value>
+      </Data>
+      <Data name="CreaterIcon">
+        <value>1438832376</value>
+      </Data>
+      <Data name="OriginCreaterId">
+        <value>62555221</value>
+      </Data>
+      <Data name="OriginCreaterNickname">
+        <value>姜汤不驱寒</value>
+      </Data>
+      <Data name="OriginCreaterName">
+        <value>null</value>
+      </Data>
+      <Data name="OriginCreaterIcon">
+        <value>1438832376</value>
+      </Data>
+      <Data name="ThumbnailId">
+        <value>1522014194</value>
+      </Data>
+      <Data name="Privacy">
+        <value>0</value>
+      </Data>
+      <Data name="ContextInfo">
+        <value>region:CN;lan:zh;model:android;system:android36;app:2bulu-V9.2.2</value>
+      </Data>
+      <Data name="Distance">
+        <value>17650.0</value>
+      </Data>
+      <Data name="ElevationGain">
+        <value>1373.9900000000016</value>
+      </Data>
+      <Data name="ElevationLoss">
+        <value>1388.089999999999</value>
+      </Data>
+      <Data name="SportAvgSpeed">
+        <value>0.7723815270669837</value>
+      </Data>
+    </ExtendedData>
+    <Style id="TrackStyle_n">
+      <LineStyle>
+        <color>ff1034e8</color>
+        <width>5</width>
+      </LineStyle>
+      <IconStyle>
+        <Icon><![CDATA[http://files.2bulu.com/f/d1?downParams=BYohR0x5OLAr0OBxohfNOA%3D%3D%0A]]>
+        </Icon>
+      </IconStyle>
+    </Style>
+    <Style id="TrackStyle_h">
+      <LineStyle>
+        <color>ff1034e8</color>
+        <width>7</width>
+        <scale>1.1</scale>
+      </LineStyle>
+      <IconStyle>
+        <Icon><![CDATA[http://files.2bulu.com/f/d1?downParams=BYohR0x5OLAr0OBxohfNOA%3D%3D%0A]]>
+        </Icon>
+      </IconStyle>
+    </Style>
+    <StyleMap id="TrackStyle">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#TrackStyle_n</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#TrackStyle_h</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="LineStringStyle">
+      <LineStyle>
+        <color>ff1034e8</color>
+        <width>6</width>
+      </LineStyle>
+    </Style>
+    <Style id="startPointStyle">
+      <IconStyle>
+        <scale>1.1</scale>
+        <Icon><![CDATA[http://files.2bulu.com/f/d1?downParams=n%2BVE0NaFmzwndk%2BZ75NU9A%3D%3D%0A]]>
+        </Icon>
+      </IconStyle>
+    </Style>
+    <Style id="endPointStyle">
+      <IconStyle>
+        <scale>1.1</scale>
+        <Icon><![CDATA[http://files.2bulu.com/f/d1?downParams=0Q3GJ5o%2FHpsr0OBxohfNOA%3D%3D%0A]]>
+        </Icon>
+      </IconStyle>
+    </Style>
+    <Style id="MarkerStylePicture">
+      <LabelStyle>
+        <color>ff00ffff</color>
+        <colorMode>normal</colorMode>
+      </LabelStyle>
+      <IconStyle>
+        <scale>1.1</scale>
+        <Icon><![CDATA[http://files.2bulu.com/f/d1?downParams=vMzvc3dTBl0r0OBxohfNOA%3D%3D%0A]]>
+        </Icon>
+      </IconStyle>
+    </Style>
+    <Style id="MarkerStyleSound">
+      <LabelStyle>
+        <color>ff00ffff</color>
+        <colorMode>normal</colorMode>
+      </LabelStyle>
+      <IconStyle>
+        <scale>1.1</scale>
+        <Icon><![CDATA[http://files.2bulu.com/f/d1?downParams=poL0RfxWHTIr0OBxohfNOA%3D%3D%0A]]>
+        </Icon>
+      </IconStyle>
+    </Style>
+    <Style id="MarkerStyleVideo">
+      <LabelStyle>
+        <color>ff00ffff</color>
+        <colorMode>normal</colorMode>
+      </LabelStyle>
+      <IconStyle>
+        <scale>1.1</scale>
+        <Icon><![CDATA[http://files.2bulu.com/f/d1?downParams=vMzvc3dTBl0r0OBxohfNOA%3D%3D%0A]]>
+        </Icon>
+      </IconStyle>
+    </Style>
+    <Style id="MarkerStyleText">
+      <LabelStyle>
+        <color>ff00ffff</color>
+        <colorMode>normal</colorMode>
+      </LabelStyle>
+      <IconStyle>
+        <scale>1.1</scale>
+        <Icon><![CDATA[http://files.2bulu.com/f/d1?downParams=s2An6%2B3%2BIWUr0OBxohfNOA%3D%3D%0A]]>
+        </Icon>
+      </IconStyle>
+    </Style>
+    <Folder id="TbuluHisPointFolder">
+      <name>标注点</name>
+      <Placemark id="startPoint">
+        <name>起点</name>
+        <styleUrl>#startPointStyle</styleUrl>
+        <TimeStamp>
+          <when>2025-12-05T23:55:46Z</when>
+        </TimeStamp>
+        <Point>
+          <coordinates>117.093355,31.2464633,129.3 </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark id="endPoint">
+        <name>终点</name>
+        <styleUrl>#endPointStyle</styleUrl>
+        <TimeStamp>
+          <when>2025-12-06T06:52:39Z</when>
+        </TimeStamp>
+        <Point>
+          <coordinates>117.0936344,31.2467012,117.34 </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark id="realPoint">
+        <name><![CDATA[登山起点
+        ]]>
+        </name>
+        <styleUrl>#MarkerStylePicture</styleUrl>
+        <description><![CDATA[<div><a href="" target="_blank"><img style="height:360px" src="https://down-files.2bulu.com/f/dn1?downParams=5i1KdYj2w1w0LvW3MqT1U7PXsz1x1PvR" /></a></div>]]>
+        </description>
+        <TimeStamp>
+          <when>2025-12-05T23:56:08Z</when>
+        </TimeStamp>
+        <Point>
+          <coordinates>117.092985,31.2464472,136.1 </coordinates>
+        </Point>
+        <ExtendedData>
+          <Data name="PosType">
+            <value>0</value>
+          </Data>
+          <Data name="Speed">
+            <value>1.365558</value>
+          </Data>
+          <Data name="Accuracy">
+            <value>1.3</value>
+          </Data>
+          <Data name="Time">
+            <value>1764978968414</value>
+          </Data>
+          <Data name="description">
+            <value></value>
+          </Data>
+          <Data name="FileId">
+            <value>1522014189</value>
+          </Data>
+          <Data name="FileSize">
+            <value>2388646</value>
+          </Data>
+          <Data name="FileType">
+            <value>0</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark id="realPoint">
+        <name><![CDATA[
+        ]]>
+        </name>
+        <styleUrl>#MarkerStylePicture</styleUrl>
+        <description><![CDATA[<div><a href="" target="_blank"><img style="height:360px" src="https://down-files.2bulu.com/f/dn1?downParams=5i1KdYj2w1xrWvOeMQlgAi7z4m%2Bwl%2F1v" /></a></div>]]>
+        </description>
+        <TimeStamp>
+          <when>2025-12-06T00:31:49Z</when>
+        </TimeStamp>
+        <Point>
+          <coordinates>117.0814187,31.2466781,440.9 </coordinates>
+        </Point>
+        <ExtendedData>
+          <Data name="PosType">
+            <value>0</value>
+          </Data>
+          <Data name="Speed">
+            <value>0.85804194</value>
+          </Data>
+          <Data name="Accuracy">
+            <value>1.3</value>
+          </Data>
+          <Data name="Time">
+            <value>1764981109438</value>
+          </Data>
+          <Data name="description">
+            <value></value>
+          </Data>
+          <Data name="FileId">
+            <value>1522014184</value>
+          </Data>
+          <Data name="FileSize">
+            <value>3269384</value>
+          </Data>
+          <Data name="FileType">
+            <value>0</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark id="realPoint">
+        <name><![CDATA[
+        ]]>
+        </name>
+        <styleUrl>#MarkerStylePicture</styleUrl>
+        <description><![CDATA[<div><a href="" target="_blank"><img style="height:360px" src="https://down-files.2bulu.com/f/dn1?downParams=5i1KdYj2w1xOWcg%2BXiXu%2Fr2CASD7eiw%2F" /></a></div>]]>
+        </description>
+        <TimeStamp>
+          <when>2025-12-06T00:48:49Z</when>
+        </TimeStamp>
+        <Point>
+          <coordinates>117.076635,31.2447917,591.7 </coordinates>
+        </Point>
+        <ExtendedData>
+          <Data name="PosType">
+            <value>0</value>
+          </Data>
+          <Data name="Speed">
+            <value>0.7731128</value>
+          </Data>
+          <Data name="Accuracy">
+            <value>1.2</value>
+          </Data>
+          <Data name="Time">
+            <value>1764982129414</value>
+          </Data>
+          <Data name="description">
+            <value></value>
+          </Data>
+          <Data name="FileId">
+            <value>1522014177</value>
+          </Data>
+          <Data name="FileSize">
+            <value>2266421</value>
+          </Data>
+          <Data name="FileType">
+            <value>0</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark id="realPoint">
+        <name><![CDATA[
+        ]]>
+        </name>
+        <styleUrl>#MarkerStylePicture</styleUrl>
+        <description><![CDATA[<div><a href="" target="_blank"><img style="height:360px" src="https://down-files.2bulu.com/f/dn1?downParams=5i1KdYj2w1yZhp0w0reCasMPcEbx%2B8yZ" /></a></div>]]>
+        </description>
+        <TimeStamp>
+          <when>2025-12-06T00:49:53Z</when>
+        </TimeStamp>
+        <Point>
+          <coordinates>117.0765325,31.2445656,584.1 </coordinates>
+        </Point>
+        <ExtendedData>
+          <Data name="PosType">
+            <value>0</value>
+          </Data>
+          <Data name="Speed">
+            <value>0.0</value>
+          </Data>
+          <Data name="Accuracy">
+            <value>1.1</value>
+          </Data>
+          <Data name="Time">
+            <value>1764982193390</value>
+          </Data>
+          <Data name="description">
+            <value></value>
+          </Data>
+          <Data name="FileId">
+            <value>1522014122</value>
+          </Data>
+          <Data name="FileSize">
+            <value>3184944</value>
+          </Data>
+          <Data name="FileType">
+            <value>0</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark id="realPoint">
+        <name><![CDATA[
+        ]]>
+        </name>
+        <styleUrl>#MarkerStylePicture</styleUrl>
+        <description><![CDATA[<div><a href="" target="_blank"><img style="height:360px" src="https://down-files.2bulu.com/f/dn1?downParams=5i1KdYj2w1yrReXgWflIsmVArX2HVBY3" /></a></div>]]>
+        </description>
+        <TimeStamp>
+          <when>2025-12-06T00:55:01Z</when>
+        </TimeStamp>
+        <Point>
+          <coordinates>117.0743968,31.2449297,533.1 </coordinates>
+        </Point>
+        <ExtendedData>
+          <Data name="PosType">
+            <value>0</value>
+          </Data>
+          <Data name="Speed">
+            <value>0.92907363</value>
+          </Data>
+          <Data name="Accuracy">
+            <value>1.0</value>
+          </Data>
+          <Data name="Time">
+            <value>1764982501462</value>
+          </Data>
+          <Data name="description">
+            <value></value>
+          </Data>
+          <Data name="FileId">
+            <value>1522014118</value>
+          </Data>
+          <Data name="FileSize">
+            <value>3543440</value>
+          </Data>
+          <Data name="FileType">
+            <value>0</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark id="realPoint">
+        <name><![CDATA[
+        ]]>
+        </name>
+        <styleUrl>#MarkerStylePicture</styleUrl>
+        <description><![CDATA[<div><a href="" target="_blank"><img style="height:360px" src="https://down-files.2bulu.com/f/dn1?downParams=5i1KdYj2w1xzsfkRG215TbCW%2F1coNf47" /></a></div>]]>
+        </description>
+        <TimeStamp>
+          <when>2025-12-06T01:01:55Z</when>
+        </TimeStamp>
+        <Point>
+          <coordinates>117.0717148,31.2470512,495.0 </coordinates>
+        </Point>
+        <ExtendedData>
+          <Data name="PosType">
+            <value>0</value>
+          </Data>
+          <Data name="Speed">
+            <value>0.935765</value>
+          </Data>
+          <Data name="Accuracy">
+            <value>1.2</value>
+          </Data>
+          <Data name="Time">
+            <value>1764982915383</value>
+          </Data>
+          <Data name="description">
+            <value></value>
+          </Data>
+          <Data name="FileId">
+            <value>1522014114</value>
+          </Data>
+          <Data name="FileSize">
+            <value>3484123</value>
+          </Data>
+          <Data name="FileType">
+            <value>0</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark id="realPoint">
+        <name><![CDATA[
+        ]]>
+        </name>
+        <styleUrl>#MarkerStylePicture</styleUrl>
+        <description><![CDATA[<div><a href="" target="_blank"><img style="height:360px" src="https://down-files.2bulu.com/f/dn1?downParams=5i1KdYj2w1xBGa2D27HZuGrEDRXdWQCT" /></a></div>]]>
+        </description>
+        <TimeStamp>
+          <when>2025-12-06T01:28:23Z</when>
+        </TimeStamp>
+        <Point>
+          <coordinates>117.0665869,31.2548533,243.0 </coordinates>
+        </Point>
+        <ExtendedData>
+          <Data name="PosType">
+            <value>0</value>
+          </Data>
+          <Data name="Speed">
+            <value>0.0</value>
+          </Data>
+          <Data name="Accuracy">
+            <value>0.9</value>
+          </Data>
+          <Data name="Time">
+            <value>1764984503397</value>
+          </Data>
+          <Data name="description">
+            <value></value>
+          </Data>
+          <Data name="FileId">
+            <value>1522014113</value>
+          </Data>
+          <Data name="FileSize">
+            <value>3599058</value>
+          </Data>
+          <Data name="FileType">
+            <value>0</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark id="realPoint">
+        <name><![CDATA[
+        ]]>
+        </name>
+        <styleUrl>#MarkerStylePicture</styleUrl>
+        <description><![CDATA[<div><a href="" target="_blank"><img style="height:360px" src="https://down-files.2bulu.com/f/dn1?downParams=5i1KdYj2w1x3ujmCUq8bzB%2Bed411FR7L" /></a></div>]]>
+        </description>
+        <TimeStamp>
+          <when>2025-12-06T01:33:07Z</when>
+        </TimeStamp>
+        <Point>
+          <coordinates>117.0659871,31.2559652,216.7 </coordinates>
+        </Point>
+        <ExtendedData>
+          <Data name="PosType">
+            <value>0</value>
+          </Data>
+          <Data name="Speed">
+            <value>0.79627526</value>
+          </Data>
+          <Data name="Accuracy">
+            <value>1.2</value>
+          </Data>
+          <Data name="Time">
+            <value>1764984787393</value>
+          </Data>
+          <Data name="description">
+            <value></value>
+          </Data>
+          <Data name="FileId">
+            <value>1522014112</value>
+          </Data>
+          <Data name="FileSize">
+            <value>3934444</value>
+          </Data>
+          <Data name="FileType">
+            <value>0</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark id="realPoint">
+        <name><![CDATA[
+        ]]>
+        </name>
+        <styleUrl>#MarkerStylePicture</styleUrl>
+        <description><![CDATA[<div><a href="" target="_blank"><img style="height:360px" src="https://down-files.2bulu.com/f/dn1?downParams=5i1KdYj2w1xI09mC0b4s8%2Bsl8ZRYTCMx" /></a></div>]]>
+        </description>
+        <TimeStamp>
+          <when>2025-12-06T01:37:55Z</when>
+        </TimeStamp>
+        <Point>
+          <coordinates>117.064812,31.255761,176.5 </coordinates>
+        </Point>
+        <ExtendedData>
+          <Data name="PosType">
+            <value>0</value>
+          </Data>
+          <Data name="Speed">
+            <value>0.0</value>
+          </Data>
+          <Data name="Accuracy">
+            <value>1.2</value>
+          </Data>
+          <Data name="Time">
+            <value>1764985075386</value>
+          </Data>
+          <Data name="description">
+            <value></value>
+          </Data>
+          <Data name="FileId">
+            <value>1522014109</value>
+          </Data>
+          <Data name="FileSize">
+            <value>3962655</value>
+          </Data>
+          <Data name="FileType">
+            <value>0</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark id="realPoint">
+        <name><![CDATA[
+        ]]>
+        </name>
+        <styleUrl>#MarkerStylePicture</styleUrl>
+        <description><![CDATA[<div><a href="" target="_blank"><img style="height:360px" src="https://down-files.2bulu.com/f/dn1?downParams=5i1KdYj2w1xE%2B3Mn2YacPIE9Ja%2FoJood" /></a></div>]]>
+        </description>
+        <TimeStamp>
+          <when>2025-12-06T02:05:41Z</when>
+        </TimeStamp>
+        <Point>
+          <coordinates>117.0532137,31.2553586,140.9 </coordinates>
+        </Point>
+        <ExtendedData>
+          <Data name="PosType">
+            <value>0</value>
+          </Data>
+          <Data name="Speed">
+            <value>1.3974708</value>
+          </Data>
+          <Data name="Accuracy">
+            <value>1.2</value>
+          </Data>
+          <Data name="Time">
+            <value>1764986741460</value>
+          </Data>
+          <Data name="description">
+            <value></value>
+          </Data>
+          <Data name="FileId">
+            <value>1522014107</value>
+          </Data>
+          <Data name="FileSize">
+            <value>3201257</value>
+          </Data>
+          <Data name="FileType">
+            <value>0</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark id="realPoint">
+        <name><![CDATA[
+        ]]>
+        </name>
+        <styleUrl>#MarkerStylePicture</styleUrl>
+        <description><![CDATA[<div><a href="" target="_blank"><img style="height:360px" src="https://down-files.2bulu.com/f/dn1?downParams=5i1KdYj2w1zJlWuNw%2BLkwR51D9h7VsIQ" /></a></div>]]>
+        </description>
+        <TimeStamp>
+          <when>2025-12-06T02:06:19Z</when>
+        </TimeStamp>
+        <Point>
+          <coordinates>117.0528851,31.2553206,138.5 </coordinates>
+        </Point>
+        <ExtendedData>
+          <Data name="PosType">
+            <value>0</value>
+          </Data>
+          <Data name="Speed">
+            <value>1.623434</value>
+          </Data>
+          <Data name="Accuracy">
+            <value>1.2</value>
+          </Data>
+          <Data name="Time">
+            <value>1764986779388</value>
+          </Data>
+          <Data name="description">
+            <value></value>
+          </Data>
+          <Data name="FileId">
+            <value>1522014103</value>
+          </Data>
+          <Data name="FileSize">
+            <value>4222696</value>
+          </Data>
+          <Data name="FileType">
+            <value>0</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark id="realPoint">
+        <name><![CDATA[
+        ]]>
+        </name>
+        <styleUrl>#MarkerStylePicture</styleUrl>
+        <description><![CDATA[<div><a href="" target="_blank"><img style="height:360px" src="https://down-files.2bulu.com/f/dn1?downParams=%2FGRa1tUqawCDHx0UHcCYHy4kzi%2BwBPMf" /></a></div>]]>
+        </description>
+        <TimeStamp>
+          <when>2025-12-06T02:23:33Z</when>
+        </TimeStamp>
+        <Point>
+          <coordinates>117.051463,31.2440217,202.5 </coordinates>
+        </Point>
+        <ExtendedData>
+          <Data name="PosType">
+            <value>0</value>
+          </Data>
+          <Data name="Speed">
+            <value>1.37122</value>
+          </Data>
+          <Data name="Accuracy">
+            <value>1.3</value>
+          </Data>
+          <Data name="Time">
+            <value>1764987813389</value>
+          </Data>
+          <Data name="description">
+            <value></value>
+          </Data>
+          <Data name="FileId">
+            <value>1522014095</value>
+          </Data>
+          <Data name="FileSize">
+            <value>1647045</value>
+          </Data>
+          <Data name="FileType">
+            <value>0</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark id="realPoint">
+        <name><![CDATA[
+        ]]>
+        </name>
+        <styleUrl>#MarkerStylePicture</styleUrl>
+        <description><![CDATA[<div><a href="" target="_blank"><img style="height:360px" src="https://down-files.2bulu.com/f/dn1?downParams=%2FGRa1tUqawA7OsVGuT7HLTfw6F%2FZpzJX" /></a></div>]]>
+        </description>
+        <TimeStamp>
+          <when>2025-12-06T02:24:47Z</when>
+        </TimeStamp>
+        <Point>
+          <coordinates>117.0519701,31.243418,207.7 </coordinates>
+        </Point>
+        <ExtendedData>
+          <Data name="PosType">
+            <value>0</value>
+          </Data>
+          <Data name="Speed">
+            <value>1.5652703</value>
+          </Data>
+          <Data name="Accuracy">
+            <value>1.2</value>
+          </Data>
+          <Data name="Time">
+            <value>1764987887388</value>
+          </Data>
+          <Data name="description">
+            <value></value>
+          </Data>
+          <Data name="FileId">
+            <value>1522014092</value>
+          </Data>
+          <Data name="FileSize">
+            <value>2837062</value>
+          </Data>
+          <Data name="FileType">
+            <value>0</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark id="realPoint">
+        <name><![CDATA[
+        ]]>
+        </name>
+        <styleUrl>#MarkerStylePicture</styleUrl>
+        <description><![CDATA[<div><a href="" target="_blank"><img style="height:360px" src="https://down-files.2bulu.com/f/dn1?downParams=%2FGRa1tUqawC%2Fjl2X81lheu8QzQ8k%2BVSQ" /></a></div>]]>
+        </description>
+        <TimeStamp>
+          <when>2025-12-06T02:27:21Z</when>
+        </TimeStamp>
+        <Point>
+          <coordinates>117.053332,31.2437188,234.2 </coordinates>
+        </Point>
+        <ExtendedData>
+          <Data name="PosType">
+            <value>0</value>
+          </Data>
+          <Data name="Speed">
+            <value>1.2806289</value>
+          </Data>
+          <Data name="Accuracy">
+            <value>1.4</value>
+          </Data>
+          <Data name="Time">
+            <value>1764988041361</value>
+          </Data>
+          <Data name="description">
+            <value></value>
+          </Data>
+          <Data name="FileId">
+            <value>1522014089</value>
+          </Data>
+          <Data name="FileSize">
+            <value>3625125</value>
+          </Data>
+          <Data name="FileType">
+            <value>0</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark id="realPoint">
+        <name><![CDATA[
+        ]]>
+        </name>
+        <styleUrl>#MarkerStylePicture</styleUrl>
+        <description><![CDATA[<div><a href="" target="_blank"><img style="height:360px" src="https://down-files.2bulu.com/f/dn1?downParams=%2FGRa1tUqawCWik5cWFLuO1o%2F3LYanG8o" /></a></div>]]>
+        </description>
+        <TimeStamp>
+          <when>2025-12-06T02:29:27Z</when>
+        </TimeStamp>
+        <Point>
+          <coordinates>117.0543132,31.2439199,238.5 </coordinates>
+        </Point>
+        <ExtendedData>
+          <Data name="PosType">
+            <value>0</value>
+          </Data>
+          <Data name="Speed">
+            <value>0.54766446</value>
+          </Data>
+          <Data name="Accuracy">
+            <value>1.1</value>
+          </Data>
+          <Data name="Time">
+            <value>1764988167402</value>
+          </Data>
+          <Data name="description">
+            <value></value>
+          </Data>
+          <Data name="FileId">
+            <value>1522014087</value>
+          </Data>
+          <Data name="FileSize">
+            <value>2705568</value>
+          </Data>
+          <Data name="FileType">
+            <value>0</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark id="realPoint">
+        <name><![CDATA[
+        ]]>
+        </name>
+        <styleUrl>#MarkerStylePicture</styleUrl>
+        <description><![CDATA[<div><a href="" target="_blank"><img style="height:360px" src="https://down-files.2bulu.com/f/dn1?downParams=%2FGRa1tUqawC1i%2FDUXwdPTZLFtz96w05F" /></a></div>]]>
+        </description>
+        <TimeStamp>
+          <when>2025-12-06T02:32:43Z</when>
+        </TimeStamp>
+        <Point>
+          <coordinates>117.0559548,31.2433615,250.5 </coordinates>
+        </Point>
+        <ExtendedData>
+          <Data name="PosType">
+            <value>0</value>
+          </Data>
+          <Data name="Speed">
+            <value>0.74686193</value>
+          </Data>
+          <Data name="Accuracy">
+            <value>1.4</value>
+          </Data>
+          <Data name="Time">
+            <value>1764988363397</value>
+          </Data>
+          <Data name="description">
+            <value></value>
+          </Data>
+          <Data name="FileId">
+            <value>1522014085</value>
+          </Data>
+          <Data name="FileSize">
+            <value>3990981</value>
+          </Data>
+          <Data name="FileType">
+            <value>0</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark id="realPoint">
+        <name><![CDATA[
+        ]]>
+        </name>
+        <styleUrl>#MarkerStylePicture</styleUrl>
+        <description><![CDATA[<div><a href="" target="_blank"><img style="height:360px" src="https://down-files.2bulu.com/f/dn1?downParams=%2FGRa1tUqawDSeG8yYP%2Bd%2F2T9u5XUTLHF" /></a></div>]]>
+        </description>
+        <TimeStamp>
+          <when>2025-12-06T02:48:09Z</when>
+        </TimeStamp>
+        <Point>
+          <coordinates>117.0551995,31.2414769,348.6 </coordinates>
+        </Point>
+        <ExtendedData>
+          <Data name="PosType">
+            <value>0</value>
+          </Data>
+          <Data name="Speed">
+            <value>0.0</value>
+          </Data>
+          <Data name="Accuracy">
+            <value>1.3</value>
+          </Data>
+          <Data name="Time">
+            <value>1764989289368</value>
+          </Data>
+          <Data name="description">
+            <value></value>
+          </Data>
+          <Data name="FileId">
+            <value>1522014078</value>
+          </Data>
+          <Data name="FileSize">
+            <value>2206762</value>
+          </Data>
+          <Data name="FileType">
+            <value>0</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark id="realPoint">
+        <name><![CDATA[遇见野猪🐗
+        ]]>
+        </name>
+        <styleUrl>#MarkerStylePicture</styleUrl>
+        <description><![CDATA[<div><a href="" target="_blank"><img style="height:360px" src="https://down-files.2bulu.com/f/dn1?downParams=%2FGRa1tUqawDSSBFG829m6PtbHQxT6pJN" /></a></div>]]>
+        </description>
+        <TimeStamp>
+          <when>2025-12-06T03:01:29Z</when>
+        </TimeStamp>
+        <Point>
+          <coordinates>117.05782,31.23836,459.6 </coordinates>
+        </Point>
+        <ExtendedData>
+          <Data name="PosType">
+            <value>0</value>
+          </Data>
+          <Data name="Speed">
+            <value>0.0</value>
+          </Data>
+          <Data name="Accuracy">
+            <value>1.1</value>
+          </Data>
+          <Data name="Time">
+            <value>1764990089415</value>
+          </Data>
+          <Data name="description">
+            <value></value>
+          </Data>
+          <Data name="FileId">
+            <value>1522014075</value>
+          </Data>
+          <Data name="FileSize">
+            <value>3507109</value>
+          </Data>
+          <Data name="FileType">
+            <value>0</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark id="realPoint">
+        <name><![CDATA[
+        ]]>
+        </name>
+        <styleUrl>#MarkerStylePicture</styleUrl>
+        <description><![CDATA[<div><a href="" target="_blank"><img style="height:360px" src="https://down-files.2bulu.com/f/dn1?downParams=%2FGRa1tUqawCkG5xO%2BrZ1Ng%2FTJjQWTHqg" /></a></div>]]>
+        </description>
+        <TimeStamp>
+          <when>2025-12-06T03:11:59Z</when>
+        </TimeStamp>
+        <Point>
+          <coordinates>117.061246,31.237938,545.4 </coordinates>
+        </Point>
+        <ExtendedData>
+          <Data name="PosType">
+            <value>0</value>
+          </Data>
+          <Data name="Speed">
+            <value>0.58420974</value>
+          </Data>
+          <Data name="Accuracy">
+            <value>1.3</value>
+          </Data>
+          <Data name="Time">
+            <value>1764990719411</value>
+          </Data>
+          <Data name="description">
+            <value></value>
+          </Data>
+          <Data name="FileId">
+            <value>1522014074</value>
+          </Data>
+          <Data name="FileSize">
+            <value>4145689</value>
+          </Data>
+          <Data name="FileType">
+            <value>0</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark id="realPoint">
+        <name><![CDATA[
+        ]]>
+        </name>
+        <styleUrl>#MarkerStyleVideo</styleUrl>
+        <description><![CDATA[<div><a href="" target="_blank"><embed style="height:360px" src="https://down-files.2bulu.com/f/dn1?downParams=%2B8DfW9bP50Xp%2FNUAJvsjQEZ43HVlbFJ9" /></a></div>]]>
+        </description>
+        <TimeStamp>
+          <when>2025-12-06T03:15:03Z</when>
+        </TimeStamp>
+        <Point>
+          <coordinates>117.0614678,31.2381247,559.6 </coordinates>
+        </Point>
+        <ExtendedData>
+          <Data name="PosType">
+            <value>0</value>
+          </Data>
+          <Data name="Speed">
+            <value>0.76796556</value>
+          </Data>
+          <Data name="Accuracy">
+            <value>1.2</value>
+          </Data>
+          <Data name="Time">
+            <value>1764990903401</value>
+          </Data>
+          <Data name="description">
+            <value></value>
+          </Data>
+          <Data name="FileId">
+            <value>1522013971</value>
+          </Data>
+          <Data name="FileSize">
+            <value>7578852</value>
+          </Data>
+          <Data name="FileType">
+            <value>2</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark id="realPoint">
+        <name><![CDATA[
+        ]]>
+        </name>
+        <styleUrl>#MarkerStylePicture</styleUrl>
+        <description><![CDATA[<div><a href="" target="_blank"><img style="height:360px" src="https://down-files.2bulu.com/f/dn1?downParams=3ovCatqbfMvnxIeTK1BUNGOAaL2Brgg7" /></a></div>]]>
+        </description>
+        <TimeStamp>
+          <when>2025-12-06T03:40:49Z</when>
+        </TimeStamp>
+        <Point>
+          <coordinates>117.063515,31.243375,506.4 </coordinates>
+        </Point>
+        <ExtendedData>
+          <Data name="PosType">
+            <value>0</value>
+          </Data>
+          <Data name="Speed">
+            <value>0.0</value>
+          </Data>
+          <Data name="Accuracy">
+            <value>0.9</value>
+          </Data>
+          <Data name="Time">
+            <value>1764992449397</value>
+          </Data>
+          <Data name="description">
+            <value></value>
+          </Data>
+          <Data name="FileId">
+            <value>1521681426</value>
+          </Data>
+          <Data name="FileSize">
+            <value>2079602</value>
+          </Data>
+          <Data name="FileType">
+            <value>0</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark id="realPoint">
+        <name><![CDATA[
+        ]]>
+        </name>
+        <styleUrl>#MarkerStylePicture</styleUrl>
+        <description><![CDATA[<div><a href="" target="_blank"><img style="height:360px" src="https://down-files.2bulu.com/f/dn1?downParams=bR3pLA0vzuAgDzPOs%2BXJSDBAhnrwPtSD" /></a></div>]]>
+        </description>
+        <TimeStamp>
+          <when>2025-12-06T03:46:51Z</when>
+        </TimeStamp>
+        <Point>
+          <coordinates>117.0647771,31.2439847,500.8 </coordinates>
+        </Point>
+        <ExtendedData>
+          <Data name="PosType">
+            <value>0</value>
+          </Data>
+          <Data name="Speed">
+            <value>0.0</value>
+          </Data>
+          <Data name="Accuracy">
+            <value>0.9</value>
+          </Data>
+          <Data name="Time">
+            <value>1764992811411</value>
+          </Data>
+          <Data name="description">
+            <value></value>
+          </Data>
+          <Data name="FileId">
+            <value>1521681363</value>
+          </Data>
+          <Data name="FileSize">
+            <value>2668098</value>
+          </Data>
+          <Data name="FileType">
+            <value>0</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark id="realPoint">
+        <name><![CDATA[
+        ]]>
+        </name>
+        <styleUrl>#MarkerStylePicture</styleUrl>
+        <description><![CDATA[<div><a href="" target="_blank"><img style="height:360px" src="https://down-files.2bulu.com/f/dn1?downParams=bR3pLA0vzuD3gyxyPJW6OhwOyKE8u86Z" /></a></div>]]>
+        </description>
+        <TimeStamp>
+          <when>2025-12-06T04:22:47Z</when>
+        </TimeStamp>
+        <Point>
+          <coordinates>117.0762823,31.2445264,564.5 </coordinates>
+        </Point>
+        <ExtendedData>
+          <Data name="PosType">
+            <value>0</value>
+          </Data>
+          <Data name="Speed">
+            <value>0.6367114</value>
+          </Data>
+          <Data name="Accuracy">
+            <value>1.4</value>
+          </Data>
+          <Data name="Time">
+            <value>1764994967431</value>
+          </Data>
+          <Data name="description">
+            <value></value>
+          </Data>
+          <Data name="FileId">
+            <value>1521681346</value>
+          </Data>
+          <Data name="FileSize">
+            <value>3399451</value>
+          </Data>
+          <Data name="FileType">
+            <value>0</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark id="realPoint">
+        <name><![CDATA[徒步算啥，大佬都是摩托越野
+        ]]>
+        </name>
+        <styleUrl>#MarkerStylePicture</styleUrl>
+        <description><![CDATA[<div><a href="" target="_blank"><img style="height:360px" src="https://down-files.2bulu.com/f/dn1?downParams=bR3pLA0vzuAUI2LkpasuSN1crilk8JIk" /></a></div>]]>
+        </description>
+        <TimeStamp>
+          <when>2025-12-06T04:32:11Z</when>
+        </TimeStamp>
+        <Point>
+          <coordinates>117.0772553,31.2465206,532.2 </coordinates>
+        </Point>
+        <ExtendedData>
+          <Data name="PosType">
+            <value>0</value>
+          </Data>
+          <Data name="Speed">
+            <value>0.7700244</value>
+          </Data>
+          <Data name="Accuracy">
+            <value>1.1</value>
+          </Data>
+          <Data name="Time">
+            <value>1764995531407</value>
+          </Data>
+          <Data name="description">
+            <value></value>
+          </Data>
+          <Data name="FileId">
+            <value>1521681328</value>
+          </Data>
+          <Data name="FileSize">
+            <value>3466363</value>
+          </Data>
+          <Data name="FileType">
+            <value>0</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark id="realPoint">
+        <name><![CDATA[
+        ]]>
+        </name>
+        <styleUrl>#MarkerStylePicture</styleUrl>
+        <description><![CDATA[<div><a href="" target="_blank"><img style="height:360px" src="https://down-files.2bulu.com/f/dn1?downParams=iPEQkBJo2y7wb%2B5DJVGVwc115EJPRakG" /></a></div>]]>
+        </description>
+        <TimeStamp>
+          <when>2025-12-06T05:06:27Z</when>
+        </TimeStamp>
+        <Point>
+          <coordinates>117.0801487,31.2568328,490.4 </coordinates>
+        </Point>
+        <ExtendedData>
+          <Data name="PosType">
+            <value>0</value>
+          </Data>
+          <Data name="Speed">
+            <value>0.43391085</value>
+          </Data>
+          <Data name="Accuracy">
+            <value>1.3</value>
+          </Data>
+          <Data name="Time">
+            <value>1764997587425</value>
+          </Data>
+          <Data name="description">
+            <value></value>
+          </Data>
+          <Data name="FileId">
+            <value>1521681299</value>
+          </Data>
+          <Data name="FileSize">
+            <value>3932834</value>
+          </Data>
+          <Data name="FileType">
+            <value>0</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark id="realPoint">
+        <name><![CDATA[
+        ]]>
+        </name>
+        <styleUrl>#MarkerStylePicture</styleUrl>
+        <description><![CDATA[<div><a href="" target="_blank"><img style="height:360px" src="https://down-files.2bulu.com/f/dn1?downParams=iPEQkBJo2y7g5M5ZK67zq2FNuWUH6y7S" /></a></div>]]>
+        </description>
+        <TimeStamp>
+          <when>2025-12-06T05:22:31Z</when>
+        </TimeStamp>
+        <Point>
+          <coordinates>117.0832436,31.2610153,555.3 </coordinates>
+        </Point>
+        <ExtendedData>
+          <Data name="PosType">
+            <value>0</value>
+          </Data>
+          <Data name="Speed">
+            <value>0.82046723</value>
+          </Data>
+          <Data name="Accuracy">
+            <value>1.2</value>
+          </Data>
+          <Data name="Time">
+            <value>1764998551418</value>
+          </Data>
+          <Data name="description">
+            <value></value>
+          </Data>
+          <Data name="FileId">
+            <value>1521681223</value>
+          </Data>
+          <Data name="FileSize">
+            <value>3186486</value>
+          </Data>
+          <Data name="FileType">
+            <value>0</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark id="realPoint">
+        <name><![CDATA[
+        ]]>
+        </name>
+        <styleUrl>#MarkerStylePicture</styleUrl>
+        <description><![CDATA[<div><a href="" target="_blank"><img style="height:360px" src="https://down-files.2bulu.com/f/dn1?downParams=iPEQkBJo2y5i%2B1V4IOJ4lKu9OwaZxCty" /></a></div>]]>
+        </description>
+        <TimeStamp>
+          <when>2025-12-06T06:14:37Z</when>
+        </TimeStamp>
+        <Point>
+          <coordinates>117.0928636,31.2575671,240.7 </coordinates>
+        </Point>
+        <ExtendedData>
+          <Data name="PosType">
+            <value>0</value>
+          </Data>
+          <Data name="Speed">
+            <value>0.2362575</value>
+          </Data>
+          <Data name="Accuracy">
+            <value>1.2</value>
+          </Data>
+          <Data name="Time">
+            <value>1765001677422</value>
+          </Data>
+          <Data name="description">
+            <value></value>
+          </Data>
+          <Data name="FileId">
+            <value>1521681204</value>
+          </Data>
+          <Data name="FileSize">
+            <value>3512065</value>
+          </Data>
+          <Data name="FileType">
+            <value>0</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark id="realPoint">
+        <name><![CDATA[
+        ]]>
+        </name>
+        <styleUrl>#MarkerStylePicture</styleUrl>
+        <description><![CDATA[<div><a href="" target="_blank"><img style="height:360px" src="https://down-files.2bulu.com/f/dn1?downParams=ikW%2FfL5rL4D%2F%2BrTMHDIkQu7aU57R3IRJ" /></a></div>]]>
+        </description>
+        <TimeStamp>
+          <when>2025-12-06T06:31:05Z</when>
+        </TimeStamp>
+        <Point>
+          <coordinates>117.0980827,31.2552664,141.1 </coordinates>
+        </Point>
+        <ExtendedData>
+          <Data name="PosType">
+            <value>0</value>
+          </Data>
+          <Data name="Speed">
+            <value>0.9568686</value>
+          </Data>
+          <Data name="Accuracy">
+            <value>1.1</value>
+          </Data>
+          <Data name="Time">
+            <value>1765002665401</value>
+          </Data>
+          <Data name="description">
+            <value></value>
+          </Data>
+          <Data name="FileId">
+            <value>1521681186</value>
+          </Data>
+          <Data name="FileSize">
+            <value>1976600</value>
+          </Data>
+          <Data name="FileType">
+            <value>0</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark id="realPoint">
+        <name><![CDATA[
+        ]]>
+        </name>
+        <styleUrl>#MarkerStylePicture</styleUrl>
+        <description><![CDATA[<div><a href="" target="_blank"><img style="height:360px" src="https://down-files.2bulu.com/f/dn1?downParams=ikW%2FfL5rL4CljBKFpQ2nuXGK1ZON%2BrDF" /></a></div>]]>
+        </description>
+        <TimeStamp>
+          <when>2025-12-06T06:34:35Z</when>
+        </TimeStamp>
+        <Point>
+          <coordinates>117.0991093,31.2541412,128.9 </coordinates>
+        </Point>
+        <ExtendedData>
+          <Data name="PosType">
+            <value>0</value>
+          </Data>
+          <Data name="Speed">
+            <value>1.3686464</value>
+          </Data>
+          <Data name="Accuracy">
+            <value>1.1</value>
+          </Data>
+          <Data name="Time">
+            <value>1765002875400</value>
+          </Data>
+          <Data name="description">
+            <value></value>
+          </Data>
+          <Data name="FileId">
+            <value>1521681122</value>
+          </Data>
+          <Data name="FileSize">
+            <value>2798299</value>
+          </Data>
+          <Data name="FileType">
+            <value>0</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark id="realPoint">
+        <name><![CDATA[
+        ]]>
+        </name>
+        <styleUrl>#MarkerStylePicture</styleUrl>
+        <description><![CDATA[<div><a href="" target="_blank"><img style="height:360px" src="https://down-files.2bulu.com/f/dn1?downParams=ikW%2FfL5rL4BIEOQXMsSOQZtK5lHqEtPa" /></a></div>]]>
+        </description>
+        <TimeStamp>
+          <when>2025-12-06T06:43:21Z</when>
+        </TimeStamp>
+        <Point>
+          <coordinates>117.0999159,31.2499263,96.0 </coordinates>
+        </Point>
+        <ExtendedData>
+          <Data name="PosType">
+            <value>0</value>
+          </Data>
+          <Data name="Speed">
+            <value>1.451002</value>
+          </Data>
+          <Data name="Accuracy">
+            <value>1.2</value>
+          </Data>
+          <Data name="Time">
+            <value>1765003401529</value>
+          </Data>
+          <Data name="description">
+            <value></value>
+          </Data>
+          <Data name="FileId">
+            <value>1521681100</value>
+          </Data>
+          <Data name="FileSize">
+            <value>3497228</value>
+          </Data>
+          <Data name="FileType">
+            <value>0</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+    </Folder>
+    <Folder id="TbuluLineStringFolder">
+      <name>导航线</name>
+      <Placemark>
+        <name><![CDATA[导航线片段1]]>
+        </name>
+        <description>
+          <div>通过“两步路”生成，http://www.2bulu.com</div>
+          <div>上传者:姜汤不驱寒</div>
+          <div>轨迹点数:1850</div>
+          <div>本段里程:17651.161058339854米</div>
+        </description>
+        <LineString>
+          <coordinates>117.093355,31.2464633,129.3 117.0932431,31.246469,129.3 117.0931185,31.2464576,130.16 117.092985,31.2464472,131.9 117.0928537,31.2464414,133.71 117.0927377,31.2464388,135.08 117.0926251,31.2464423,135.48 117.0925043,31.2464329,135.79 117.0923813,31.2464182,135.96 117.0922688,31.2463947,135.46 117.0921555,31.2464009,135.52 117.0920463,31.2464051,136.76 117.0919159,31.2464023,138.67 117.0919159,31.2464023,138.67 117.0918683,31.2464017,145.2 117.0918683,31.2464017,145.2 117.09176,31.2463817,145.2 117.0916545,31.2463744,144.68 117.0915405,31.2463706,145.03 117.091469,31.2463743,145.84 117.0915555,31.2463741,147.28 117.0917019,31.2463769,148.37 117.0918354,31.2463856,148.42 117.0919668,31.2463987,147.73 117.0921012,31.2464018,146.38 117.0922474,31.2463869,144.71 117.0923928,31.2463845,141.95 117.0925193,31.2463891,139.05 117.0926406,31.2463999,136.27 117.092752,31.2464176,134.44 117.0928793,31.2464322,133.26 117.0929969,31.2464325,130.44 117.0931031,31.2464448,129.39 117.0932092,31.2464586,129.18 117.0933149,31.2464638,129.06 117.0934282,31.2464793,128.99 117.0934783,31.2465704,128.39 117.0934587,31.2465347,126.46 117.0933668,31.2464896,126.22 117.093234,31.2464671,126.86 117.0930995,31.2464557,127.39 117.0929653,31.2464463,127.87 117.0928293,31.2464447,127.84 117.0926895,31.2464418,127.26 117.0925717,31.2464341,127.24 117.0924415,31.2464207,128.38 117.0923159,31.246394,129.68 117.0922048,31.2463903,130.38 117.0921014,31.2464074,132.62 117.0919786,31.2464124,135.84 117.0918667,31.2463977,138.83 117.0917518,31.2463781,140.84 117.0916393,31.2463678,142.54 117.0915239,31.2463679,144.55 117.0914061,31.2463768,146.89 117.0912812,31.2463682,148.32 117.091164,31.2463962,150.03 117.0910839,31.2464582,151.95 117.0909896,31.2464871,155.72 117.0909907,31.2465712,157.99 117.0909862,31.2466695,160.1 117.0909392,31.2467514,163.84 117.0908641,31.2468188,167.18 117.0907809,31.2468893,169.68 117.0907031,31.2469566,172.1 117.0906226,31.2470329,174.34 117.090534,31.2470952,178.02 117.0904317,31.247137,181.97 117.0903175,31.2471556,186.37 117.0902038,31.2471822,190.21 117.0900753,31.2471962,193.17 117.089962,31.2472038,195.64 117.0898504,31.247195,198.33 117.0897454,31.2471761,201.03 117.0896365,31.2471686,204.11 117.0895218,31.2471755,206.99 117.08941,31.2471975,209.7 117.0892983,31.2471956,213.01 117.0891829,31.2471825,215.46 117.0890648,31.2471596,217.93 117.0889486,31.2471643,220.02 117.0888394,31.2471812,222.55 117.0887304,31.2472192,225.84 117.0886199,31.2472513,229.31 117.0885073,31.2472931,233.91 117.0884114,31.2473442,237.52 117.0883293,31.2474078,242.67 117.0882639,31.2474862,249.27 117.0881821,31.2474738,255.22 117.088089,31.2474279,259.34 117.088089,31.2474279,259.34 117.088089,31.2474279,259.34 117.088089,31.2474279,259.34 117.0880567,31.2474917,262.81 117.0880567,31.2474917,262.81 117.0879933,31.2475733,264.44 117.0878821,31.247576,267.43 117.0877739,31.2475506,272.8 117.0876639,31.2475109,277.44 117.0875513,31.2474743,282.41 117.0874409,31.2474362,286.62 117.0873355,31.2474001,290.1 117.0872358,31.2473504,292.98 117.0871305,31.2472961,295.35 117.087034,31.2472447,298.0 117.0869283,31.2471951,300.41 117.0868188,31.2471514,302.68 117.0867107,31.2471237,305.32 117.0867107,31.2471237,305.32 117.0866097,31.2470852,308.53 117.0866097,31.2470852,308.53 117.0865114,31.2470305,310.24 117.0864062,31.2469811,312.46 117.086307,31.2469321,316.18 117.0862077,31.2468948,320.57 117.0861143,31.2468416,325.02 117.0860243,31.2467884,329.35 117.0860243,31.2467884,329.35 117.0859089,31.2467696,333.25 117.0859089,31.2467696,333.25 117.0858075,31.2467222,337.48 117.0857062,31.2466765,341.53 117.0856148,31.246622,345.56 117.0855182,31.2465759,349.24 117.0854128,31.2465221,352.75 117.085308,31.2464905,356.0 117.085308,31.2464905,356.0 117.0852076,31.2464535,359.01 117.0852076,31.2464535,359.01 117.085104,31.2464198,361.89 117.0849928,31.2464083,365.2 117.0848753,31.2463971,369.07 117.0847722,31.2463496,372.05 117.0846611,31.2463194,376.42 117.0845505,31.2463071,379.98 117.0845505,31.2463071,379.98 117.08444,31.246305,382.91 117.08444,31.246305,382.91 117.0843317,31.2463117,386.95 117.0842388,31.2463522,389.47 117.0842285,31.2462919,390.94 117.0841588,31.2462404,392.73 117.0840613,31.246261,396.03 117.0839717,31.246316,400.79 117.0838856,31.2463858,405.27 117.0837989,31.2464601,407.69 117.0837057,31.2465134,409.54 117.0836028,31.2465473,411.55 117.0834868,31.246582,413.03 117.0833666,31.2466244,413.53 117.0832486,31.246674,414.04 117.0831459,31.2467198,413.76 117.0830342,31.2467538,413.65 117.0829197,31.2467872,414.62 117.0828131,31.2468348,415.86 117.0827134,31.246888,417.17 117.0826046,31.2469163,419.29 117.0824919,31.2469211,421.49 117.0823819,31.2469046,423.6 117.0822592,31.2468809,425.28 117.0821371,31.2468542,427.61 117.0820158,31.2468217,429.93 117.0818927,31.2467931,431.42 117.0817666,31.2467692,432.53 117.0816445,31.2467447,434.32 117.0815292,31.2467112,436.38 117.0814187,31.2466781,438.02 117.0813372,31.2467182,439.26 117.0812382,31.2467314,442.2 117.081131,31.2466997,444.31 117.0810295,31.2466559,446.46 117.0809293,31.2466124,449.4 117.0809293,31.2466124,449.4 117.0808258,31.2466108,452.5 117.0808258,31.2466108,452.5 117.0807121,31.2466142,456.11 117.0805923,31.2466215,460.92 117.0804823,31.2466451,465.34 117.0803701,31.2466702,469.5 117.0802645,31.2466531,473.5 117.0801589,31.2466661,477.8 117.0800416,31.2466369,480.98 117.0799274,31.2466079,485.85 117.0798299,31.2465584,489.27 117.0797385,31.2465062,491.69 117.0796386,31.2464447,493.16 117.0795398,31.2463809,493.56 117.0794452,31.2463134,494.35 117.0793545,31.2462591,494.98 117.0793152,31.246229,495.07 117.0793152,31.246229,495.07 117.0793152,31.246229,495.07 117.0793152,31.246229,495.07 117.0793152,31.246229,495.07 117.0793152,31.246229,495.07 117.0793152,31.246229,495.07 117.0793152,31.246229,495.07 117.079235,31.2462,495.9 117.079235,31.2462,495.9 117.0791283,31.2461883,495.77 117.0790174,31.2461555,497.93 117.0789135,31.2461267,500.63 117.078808,31.2460964,504.96 117.0788693,31.2460959,509.58 117.0789005,31.2460276,513.12 117.0788099,31.2460282,516.51 117.078698,31.2460569,519.34 117.0785781,31.2460548,522.08 117.0784742,31.2460162,525.23 117.0783548,31.2460033,527.32 117.0782452,31.2459782,528.95 117.0781503,31.2459245,533.19 117.078072,31.2458533,537.19 117.0779827,31.245784,540.46 117.0778668,31.2457384,543.75 117.0777524,31.2457526,547.08 117.0776574,31.2458066,551.13 117.0775463,31.2458414,554.9 117.07743,31.2458537,558.86 117.0773123,31.2458279,562.45 117.0771958,31.2457938,565.01 117.0771127,31.2457303,566.6 117.0770369,31.2456628,567.5 117.0769445,31.2455976,568.02 117.076851,31.245531,569.34 117.0768186,31.2454384,572.03 117.0768013,31.2453429,573.74 117.0767974,31.2452331,574.84 117.0768071,31.245129,576.16 117.076796,31.2450322,577.81 117.0767453,31.2449497,580.26 117.0766815,31.2448672,583.59 117.076574,31.2448351,586.65 117.076635,31.2447917,589.12 117.0766533,31.2447017,590.23 117.0765899,31.2446159,591.08 117.0765325,31.2445656,590.44 117.0764378,31.2445239,587.71 117.076328,31.2445255,583.92 117.0762166,31.2445178,579.35 117.0760908,31.2445309,574.13 117.0759762,31.2445254,569.21 117.0758533,31.2445114,566.37 117.0757415,31.2444893,564.23 117.0756279,31.2445061,565.25 117.0755159,31.2445415,567.34 117.0754069,31.2445245,569.17 117.0753791,31.2445927,567.55 117.0754032,31.2446851,563.36 117.0754266,31.2447276,559.2 117.075367,31.2447762,555.89 117.0752579,31.2447953,553.48 117.0751214,31.2447952,549.62 117.0749779,31.2447935,544.49 117.0748419,31.2447994,538.99 117.0747223,31.2448256,534.86 117.0746071,31.2448455,533.46 117.0744868,31.2448684,532.75 117.0743968,31.2449297,533.24 117.0742927,31.2449773,533.18 117.0742094,31.2450415,531.08 117.0741262,31.2451024,528.08 117.0740693,31.2451786,525.46 117.073995,31.2452574,523.07 117.0739039,31.2453373,521.28 117.0738179,31.2454032,521.03 117.0737473,31.2454723,521.79 117.0736611,31.2455406,522.35 117.0735623,31.2456025,522.33 117.0734782,31.2456683,520.73 117.0733677,31.245701,516.37 117.0732749,31.2457566,511.69 117.0731661,31.2457685,507.4 117.0730786,31.2458206,503.27 117.0730209,31.2459045,498.76 117.0729434,31.2459766,493.92 117.0728464,31.2460383,489.44 117.0727412,31.2460631,486.2 117.0726327,31.2460984,483.62 117.0725328,31.2461611,481.59 117.0724405,31.2462231,480.04 117.0723547,31.2462923,479.47 117.072262,31.2463674,478.71 117.0721524,31.2463676,479.78 117.0720455,31.2463997,482.37 117.071938,31.2464548,485.31 117.0718232,31.246491,487.76 117.0717183,31.2465454,489.45 117.0716566,31.2466206,491.58 117.0716565,31.2467278,493.27 117.0716828,31.2468388,494.23 117.0717015,31.2469512,495.03 117.0717148,31.2470512,495.28 117.0717148,31.2470512,495.28 117.0717148,31.2470512,495.28 117.0717148,31.2470512,495.28 117.0716683,31.2471533,495.16 117.0716683,31.2471533,495.16 117.0716683,31.2471533,495.16 117.0715567,31.2472233,494.01 117.0715567,31.2472233,494.01 117.0715433,31.2473183,487.64 117.0715046,31.2474063,481.56 117.071446,31.2474827,477.15 117.0713433,31.2475266,474.59 117.0712196,31.247553,473.47 117.0711411,31.2476163,471.64 117.0710622,31.2476853,467.28 117.071006,31.2477705,461.95 117.0709864,31.2478646,456.04 117.0709864,31.2478646,456.04 117.07098,31.2479733,450.47 117.07098,31.2479733,450.47 117.070915,31.2480567,444.89 117.0708472,31.2481315,439.09 117.0707801,31.2482036,435.48 117.0706832,31.2482196,431.92 117.0706006,31.2482769,425.37 117.0705523,31.2483586,419.36 117.0704903,31.2484412,414.17 117.0704266,31.2485325,410.1 117.0703794,31.2486312,406.92 117.0703271,31.2487165,403.34 117.0703108,31.2487397,400.27 117.0703108,31.2487397,400.27 117.0703108,31.2487397,400.27 117.0703108,31.2487397,400.27 117.0702283,31.2487683,398.48 117.0702283,31.2487683,398.48 117.070125,31.2487933,395.69 117.0700273,31.2488338,391.44 117.0699846,31.2488745,387.08 117.0699846,31.2488745,387.08 117.0699003,31.2489204,382.74 117.0699003,31.2489204,382.74 117.0698079,31.2489779,378.85 117.0697245,31.2490529,375.56 117.0696413,31.249131,373.81 117.0695694,31.24921,372.73 117.0695103,31.2493235,371.17 117.0693939,31.2493514,369.81 117.0692944,31.2494096,368.17 117.0692123,31.2494725,368.01 117.0691283,31.2495297,368.31 117.0690316,31.2495773,368.86 117.0689701,31.2496516,369.7 117.0689834,31.2497388,371.85 117.0689872,31.2498371,374.15 117.0689751,31.2499345,375.46 117.0689088,31.2500189,374.92 117.0688437,31.2501017,372.11 117.0688032,31.2501981,368.75 117.0688269,31.2502909,365.42 117.0688121,31.2503832,361.19 117.0688083,31.25048,356.42 117.0687672,31.2505761,352.11 117.0687145,31.2506653,347.76 117.0686604,31.2507569,344.42 117.0686526,31.250851,341.27 117.06863,31.2509422,337.89 117.0686037,31.2509685,334.92 117.0686037,31.2509685,334.92 117.0685181,31.2509786,332.29 117.0685181,31.2509786,332.29 117.0685262,31.2510365,329.89 117.0685041,31.2511222,327.31 117.0684726,31.2512131,326.06 117.0684451,31.2513089,325.0 117.0684219,31.2514037,323.88 117.0683328,31.2514897,323.93 117.0682981,31.2515795,323.4 117.0682882,31.2516746,322.28 117.0682673,31.2517716,319.88 117.0682343,31.2518715,316.66 117.0682051,31.2519734,313.02 117.0681853,31.2520744,309.92 117.0681727,31.2521724,307.07 117.0681446,31.2522628,304.63 117.0680991,31.252352,303.16 117.0680175,31.2524285,301.84 117.0679478,31.2525021,301.26 117.0678738,31.2525716,299.69 117.0678378,31.2526679,297.59 117.0678088,31.2527595,294.75 117.067773,31.2528456,292.62 117.0677523,31.2529432,290.2 117.0676691,31.2530075,287.19 117.0675622,31.2530729,283.84 117.0674794,31.2531401,280.34 117.0674209,31.2532188,278.26 117.0673739,31.2533095,277.11 117.0673224,31.2534079,276.08 117.0672854,31.2535132,274.71 117.0672346,31.253605,272.64 117.067189,31.2536961,270.6 117.0671517,31.2537885,269.1 117.0671261,31.2538891,267.08 117.0670678,31.2539801,264.68 117.067018,31.2540697,261.25 117.0669701,31.2541704,258.13 117.0669506,31.2542741,255.28 117.0669453,31.2543809,253.48 117.0669161,31.254491,251.17 117.0668578,31.254578,248.17 117.0668268,31.2546049,246.25 117.0667764,31.2546598,245.8 117.0667059,31.2547312,245.67 117.066625,31.2548079,245.38 117.0665869,31.2548533,244.7 117.0665583,31.2549318,243.97 117.0665229,31.2550188,242.18 117.0664872,31.2551077,240.04 117.0664872,31.2551077,240.04 117.0663911,31.2552807,237.78 117.0663911,31.2552807,237.78 117.0663509,31.2553735,234.74 117.0662916,31.2554603,234.2 117.0662514,31.2555494,234.12 117.0661925,31.2556369,234.37 117.0661339,31.2557162,233.52 117.0660847,31.2557962,231.1 117.0660281,31.2558771,228.22 117.0659809,31.2559672,225.03 117.0659513,31.2560657,221.92 117.0659101,31.2561518,218.94 117.0658435,31.2562327,215.57 117.0657763,31.2563145,212.57 117.0657342,31.2564045,209.7 117.0657342,31.2564045,209.7 117.0658155,31.2562523,206.13 117.0658155,31.2562523,206.13 117.065884,31.2561544,205.99 117.0659567,31.2560663,208.02 117.0659871,31.2559652,210.55 117.065974,31.2558657,213.19 117.0659403,31.2557731,215.35 117.0658545,31.2557051,215.37 117.0658545,31.2557051,215.37 117.0657664,31.2556335,213.62 117.0657664,31.2556335,213.62 117.0657664,31.2556335,213.62 117.0656779,31.2556606,209.83 117.0656779,31.2556606,209.83 117.0655805,31.2557096,205.94 117.0654736,31.2557557,201.88 117.0653594,31.2557604,198.02 117.0652512,31.255744,194.44 117.065145,31.2557575,188.1 117.0650397,31.255746,183.76 117.064951,31.2556997,179.56 117.0648546,31.2557106,177.08 117.064812,31.255761,176.7 117.0647739,31.2557176,176.62 117.064707,31.2556418,177.73 117.0646528,31.2555539,179.87 117.064615,31.2554602,183.49 117.0645679,31.2553694,187.88 117.0645679,31.2553694,187.88 117.0645717,31.255265,190.9 117.0645717,31.255265,190.9 117.0644767,31.2552133,193.91 117.0643929,31.2551462,196.75 117.0643125,31.2550839,200.08 117.0642244,31.2550195,205.6 117.064162,31.2549354,210.54 117.0640842,31.2548707,215.56 117.0640345,31.2547879,219.75 117.0639301,31.2547782,222.74 117.0638305,31.2548173,226.64 117.0637312,31.2548005,228.86 117.0636617,31.2547361,229.05 117.063601,31.25465,226.92 117.0635421,31.2545613,224.03 117.0635379,31.2545384,220.36 117.0635379,31.2545384,220.36 117.0634802,31.254496,218.1 117.0634802,31.254496,218.1 117.0634083,31.2544349,213.88 117.0633324,31.2543441,210.41 117.0632664,31.2542395,207.44 117.0631963,31.2542258,204.62 117.0630945,31.2542447,201.52 117.0630189,31.2541951,197.94 117.0630462,31.2541041,194.35 117.0630968,31.2540084,191.36 117.0631375,31.2539003,187.55 117.0631151,31.2538097,183.14 117.0630066,31.2537785,180.16 117.062889,31.2538203,179.53 117.0627968,31.2539106,179.52 117.0627101,31.2540053,178.52 117.0626359,31.2540971,177.74 117.0625575,31.2541709,177.12 117.0625508,31.2541689,176.38 117.0625508,31.2541689,176.38 117.0625508,31.2541689,176.38 117.0625508,31.2541689,176.38 117.0625508,31.2541689,176.38 117.0625508,31.2541689,176.38 117.0625508,31.2541689,176.38 117.0625508,31.2541689,176.38 117.062475,31.2543367,176.56 117.062475,31.2543367,176.56 117.0624036,31.2544291,177.22 117.0623383,31.2545092,177.17 117.0622572,31.2545717,176.37 117.0621644,31.2546257,175.3 117.0620748,31.2546928,174.92 117.0619888,31.2547598,175.21 117.0618971,31.2548416,176.41 117.0618971,31.2548416,176.41 117.0615676,31.255031,177.83 117.0615676,31.255031,177.83 117.0614587,31.2550534,174.29 117.0613326,31.2550505,171.32 117.0612202,31.255048,169.03 117.0611953,31.2550434,167.17 117.0611207,31.2550342,165.85 117.0609904,31.2550517,164.71 117.060875,31.2550872,163.46 117.0607532,31.2551269,161.97 117.0606135,31.2551603,160.69 117.0604893,31.2551979,161.47 117.0603923,31.2552606,161.22 117.0602701,31.2553158,161.64 117.0601496,31.255368,161.84 117.0600515,31.2554262,162.86 117.0599682,31.255494,163.73 117.0598866,31.2555725,163.33 117.0597942,31.2556642,162.54 117.0597171,31.2557472,162.61 117.0596344,31.2558121,162.99 117.0595402,31.2558852,163.43 117.0594341,31.2559421,164.06 117.0593155,31.255933,163.86 117.0591946,31.2559496,163.62 117.0590853,31.2559371,162.84 117.0589684,31.2559435,162.13 117.0588411,31.2559663,160.79 117.0587252,31.2560014,158.25 117.0586105,31.2560301,155.78 117.058506,31.2560628,154.24 117.0584025,31.2560993,152.76 117.0582988,31.2561355,151.62 117.0581908,31.2561637,150.92 117.0580785,31.2561838,150.65 117.057966,31.2561937,150.54 117.0578563,31.2562018,150.4 117.0577465,31.2562063,149.92 117.0576366,31.2562152,149.27 117.0575229,31.2562161,148.59 117.0574128,31.2562116,147.69 117.0572967,31.2561893,147.48 117.0571808,31.2561623,147.32 117.0570666,31.2561411,146.45 117.056948,31.2561154,145.14 117.0568204,31.256107,144.91 117.0566997,31.2561191,145.2 117.0565972,31.2561592,145.25 117.0565,31.256218,145.23 117.0564024,31.25628,145.13 117.0563014,31.2563397,145.12 117.056195,31.2563871,145.07 117.0560778,31.2564207,145.08 117.0559544,31.2564408,144.92 117.0558283,31.2564545,144.44 117.0557093,31.2564494,143.78 117.0555936,31.2564186,143.05 117.0554802,31.256371,142.64 117.0553698,31.2563059,142.71 117.0552679,31.2562602,142.75 117.0551525,31.256225,142.64 117.0550378,31.2561949,142.06 117.0549062,31.2561911,142.08 117.0547761,31.2561801,143.03 117.0546539,31.2562173,144.27 117.05454,31.2562203,143.16 117.0545116,31.2561277,140.08 117.0544989,31.2560217,138.07 117.0544768,31.2559126,138.04 117.0544054,31.255846,138.19 117.054297,31.2558458,138.24 117.0542622,31.2558536,137.79 117.0541835,31.25583,137.49 117.0541102,31.2557685,136.46 117.0540425,31.2556908,136.14 117.0539671,31.2556183,136.16 117.0538762,31.2555534,136.48 117.0537813,31.2554897,136.7 117.0536684,31.2554501,137.39 117.0535572,31.2554207,138.13 117.0534468,31.2553998,138.72 117.0533311,31.255377,139.14 117.0532137,31.2553586,139.17 117.0531049,31.2553513,139.91 117.0529958,31.2553339,140.51 117.0528851,31.2553206,140.59 117.0527974,31.2552563,139.69 117.0527257,31.2551632,141.46 117.0526911,31.2550522,142.08 117.0526898,31.254929,142.43 117.0527179,31.2548251,141.99 117.0527108,31.2547254,141.39 117.052705,31.2546234,141.65 117.0526923,31.2545154,141.72 117.0526883,31.2544139,140.89 117.0527205,31.2543077,140.55 117.052733,31.2542058,141.43 117.05276,31.2541156,142.41 117.0527472,31.2540271,141.16 117.0527541,31.2539373,141.43 117.052706,31.2538514,141.51 117.0526503,31.2537656,143.4 117.0525733,31.2536833,144.69 117.0524994,31.2535921,145.73 117.0524551,31.2534897,146.57 117.0524163,31.2533888,147.32 117.0523748,31.2532965,148.21 117.052305,31.2532091,148.12 117.0522371,31.2531069,146.74 117.0521801,31.2530076,144.96 117.0521001,31.2529162,143.77 117.0520365,31.2528366,142.97 117.0519813,31.2527497,142.68 117.0519288,31.2526481,144.41 117.051928,31.2525498,146.13 117.0519444,31.2524547,147.53 117.0520141,31.2523598,148.72 117.0520606,31.2522649,149.92 117.0521018,31.2521712,152.06 117.0521389,31.2520842,153.11 117.0521817,31.2519958,154.01 117.0522205,31.251899,154.48 117.0522713,31.251794,155.18 117.0523153,31.2516926,155.36 117.0523499,31.2515994,154.52 117.0523874,31.2515044,153.18 117.0524478,31.2514046,152.76 117.0524829,31.2512917,153.46 117.052505,31.2511804,154.86 117.0525195,31.2510644,155.35 117.0525071,31.2509632,155.71 117.0525071,31.2509632,155.71 117.052481,31.2508666,157.0 117.052481,31.2508666,157.0 117.0524431,31.2507699,156.78 117.0524315,31.2506726,155.37 117.052396,31.2505748,153.79 117.05236,31.2504666,153.49 117.0523186,31.2503609,154.31 117.052272,31.2502642,154.87 117.0522365,31.2501659,155.78 117.0522209,31.2500641,157.17 117.0522208,31.2499521,158.43 117.0522203,31.2498478,159.88 117.0522206,31.2497344,161.48 117.0522379,31.2496213,162.56 117.0522647,31.2495214,162.32 117.0522876,31.2494164,161.49 117.0522791,31.2493128,160.85 117.0522488,31.2492158,160.96 117.0521856,31.2491387,162.7 117.0521187,31.249056,164.38 117.0520546,31.2489736,164.34 117.0519657,31.2489173,164.2 117.0518859,31.2488528,164.97 117.0518214,31.2487724,166.79 117.0517765,31.2486871,168.64 117.0517534,31.2485907,169.4 117.0517442,31.2484896,169.79 117.0517395,31.2483889,169.96 117.0517483,31.2482729,170.15 117.0517347,31.2481655,170.34 117.051719,31.248056,171.87 117.0516504,31.247967,172.14 117.0515842,31.247882,170.45 117.0515569,31.2477886,170.77 117.0515092,31.2476914,172.63 117.0514301,31.2476066,174.86 117.0513374,31.2475429,176.68 117.0512843,31.2474613,178.71 117.0512649,31.2473641,180.86 117.0512704,31.2472678,182.47 117.0512512,31.247169,183.38 117.0512829,31.2470772,184.42 117.0513181,31.2469772,184.89 117.0513392,31.2468739,184.81 117.0513347,31.246771,184.24 117.0513007,31.24667,183.49 117.0512823,31.2465697,183.32 117.0512769,31.2464748,183.83 117.0512616,31.2463804,184.29 117.0512435,31.2462898,184.34 117.0512246,31.246199,184.84 117.0512081,31.2460992,185.21 117.0511891,31.2460008,185.38 117.0511866,31.2459072,186.33 117.0512228,31.2458155,187.48 117.0512899,31.2457355,188.31 117.0513531,31.2456546,188.82 117.051432,31.2455663,189.93 117.0514851,31.2454675,191.42 117.0515897,31.245429,194.6 117.0517138,31.2454118,198.0 117.0518374,31.2453946,200.49 117.0519447,31.2453521,201.74 117.052046,31.2452989,201.08 117.0521079,31.245211,200.53 117.0520705,31.2451115,200.69 117.0519931,31.2450101,200.78 117.0518877,31.2449324,200.53 117.0517703,31.2448682,200.86 117.0516657,31.2447946,202.73 117.0515888,31.244715,203.92 117.0515318,31.2446195,204.56 117.0514848,31.2445297,204.96 117.0514323,31.2444393,205.11 117.0513939,31.2443363,206.05 117.0513928,31.2442302,207.36 117.0514218,31.2441212,206.86 117.051463,31.2440217,205.85 117.0514993,31.2439324,204.41 117.0515254,31.2438353,202.86 117.0515505,31.2437297,202.14 117.0515804,31.243631,202.21 117.0516509,31.2435478,203.32 117.0517548,31.2435166,205.55 117.051861,31.2434683,206.43 117.0519701,31.243418,207.02 117.0519701,31.243418,207.02 117.0521016,31.243302,207.31 117.0521016,31.243302,207.31 117.0521857,31.2433388,207.39 117.0522664,31.2434279,208.0 117.0523416,31.243522,209.2 117.0524474,31.2435762,210.32 117.0525672,31.2435836,212.89 117.0526804,31.243577,216.77 117.0527873,31.2435843,218.63 117.0528938,31.2436015,219.26 117.0530002,31.2436264,220.44 117.053103,31.2436702,221.89 117.0532183,31.2437103,224.0 117.053332,31.2437188,226.45 117.0534309,31.2437491,229.78 117.0535341,31.2437926,231.86 117.053562,31.2438756,232.61 117.0536139,31.243957,231.49 117.0537112,31.2439888,229.73 117.0538173,31.2439461,227.39 117.0538958,31.2439871,225.63 117.0540028,31.2439913,224.93 117.0541234,31.2439976,225.52 117.0542377,31.243982,227.62 117.0543132,31.2439199,230.62 117.0544356,31.2439038,234.01 117.0545483,31.2438826,235.17 117.054642,31.243835,235.53 117.0547373,31.2437914,235.21 117.0548053,31.2437019,234.99 117.0548962,31.2436436,235.12 117.0549847,31.2435645,237.39 117.0550944,31.2435226,239.59 117.0551819,31.2434828,241.19 117.0552875,31.2434486,242.22 117.0553967,31.2434129,243.29 117.0555239,31.2433898,244.2 117.0556459,31.2434021,245.19 117.0557598,31.2434316,246.05 117.055864,31.2434149,246.68 117.0559548,31.2433615,247.55 117.0559213,31.2432885,248.82 117.0558334,31.2432187,249.5 117.0557242,31.2431488,250.57 117.0556329,31.24308,251.62 117.0555718,31.2429959,253.03 117.055542,31.2429041,255.73 117.055568,31.2429443,257.82 117.0555784,31.2430401,259.83 117.0556415,31.2431318,260.85 117.0557388,31.2432092,260.44 117.0557648,31.2431491,260.38 117.0557534,31.2430403,261.98 117.0557153,31.2429345,264.53 117.0556679,31.242835,265.85 117.0556316,31.2427296,266.69 117.0555951,31.2426311,268.59 117.0555879,31.2425286,272.08 117.0555228,31.2424473,274.45 117.0554201,31.242418,276.11 117.0553199,31.2424704,276.58 117.0552364,31.2424468,277.19 117.0551694,31.2423752,280.55 117.055062,31.2423546,286.42 117.0550104,31.2422856,291.57 117.0549307,31.2422216,295.46 117.0548838,31.2421388,298.57 117.0548767,31.2420387,305.25 117.0548852,31.241935,309.92 117.0548712,31.2418418,312.96 117.0548842,31.2417447,317.67 117.0549758,31.2417113,322.46 117.0549758,31.2417113,322.46 117.0549758,31.2417113,322.46 117.0549758,31.2417113,322.46 117.0549758,31.2417113,322.46 117.0549758,31.2417113,322.46 117.055105,31.2416867,326.65 117.055105,31.2416867,326.65 117.0551617,31.2416017,331.4 117.0551647,31.2415026,334.8 117.0551995,31.2414769,338.93 117.0551987,31.2414038,343.09 117.055205,31.2413055,345.93 117.0552617,31.2412235,348.71 117.0553587,31.241163,352.41 117.0554091,31.2410753,355.97 117.0554114,31.240979,359.21 117.0554182,31.2408804,360.8 117.0554583,31.2407907,363.12 117.0555069,31.2407049,365.65 117.0555438,31.240614,368.47 117.0555866,31.2405298,372.09 117.0555766,31.2404269,374.72 117.0555645,31.2403156,376.0 117.0555531,31.2402108,377.12 117.0555023,31.2401118,379.43 117.0554666,31.2400264,378.73 117.0555267,31.2399632,379.62 117.0556148,31.2399047,381.98 117.0557233,31.2398651,384.27 117.055845,31.2398424,387.08 117.0559344,31.2397843,390.27 117.0560345,31.2397515,392.99 117.0561441,31.2397251,396.65 117.0562655,31.2396902,398.05 117.0563793,31.2396502,400.01 117.0564692,31.2395932,402.2 117.0565452,31.2395292,405.3 117.0566525,31.2394999,409.08 117.0567276,31.239438,413.0 117.0567887,31.2393603,415.84 117.0567887,31.2393603,415.84 117.0568346,31.239274,419.44 117.0568346,31.239274,419.44 117.0568639,31.2391774,423.34 117.0568975,31.2390869,426.12 117.0569583,31.2390074,429.16 117.0570434,31.2389497,432.53 117.0571312,31.2388833,436.31 117.0572082,31.2388048,439.74 117.0572737,31.2387103,441.57 117.0573225,31.2386192,441.89 117.0574046,31.2385543,442.67 117.0575014,31.238492,444.1 117.0576099,31.2384744,445.95 117.0577062,31.2384135,449.89 117.0578167,31.2383715,452.52 117.0578167,31.2383715,452.52 117.0578167,31.2383715,452.52 117.0578167,31.2383715,452.52 117.0578167,31.2383715,452.52 117.0578167,31.2383715,452.52 117.0578167,31.2383715,452.52 117.0578167,31.2383715,452.52 117.0579283,31.238335,454.62 117.0579283,31.238335,454.62 117.0580183,31.23828,457.1 117.0581168,31.2382349,457.53 117.0582258,31.2381979,457.39 117.0583393,31.2381874,457.35 117.0584566,31.2382048,457.76 117.0585646,31.2382295,459.88 117.0586762,31.2382231,462.69 117.058783,31.2382348,466.09 117.0588817,31.2382678,468.93 117.0588817,31.2382678,468.93 117.0589915,31.2382616,471.59 117.0589915,31.2382616,471.59 117.0590933,31.2382296,475.12 117.0591969,31.2382045,478.9 117.059304,31.2381967,481.57 117.0594211,31.2381909,483.04 117.0595405,31.2381966,485.82 117.0596363,31.2381547,488.35 117.059723,31.2380959,491.21 117.0598112,31.2380342,494.09 117.0598659,31.2379486,497.23 117.0599615,31.2379006,499.67 117.0599615,31.2379006,499.67 117.0599615,31.2379006,499.67 117.0599615,31.2379006,499.67 117.060045,31.2379683,502.05 117.060045,31.2379683,502.05 117.0601417,31.2379033,505.73 117.0602468,31.2378835,509.46 117.060365,31.2378806,512.36 117.0604861,31.2378858,514.66 117.0606002,31.237889,516.95 117.0607174,31.2378876,519.17 117.0608245,31.2379088,521.55 117.0608245,31.2379088,521.55 117.0609367,31.237935,525.53 117.0609367,31.237935,525.53 117.0610417,31.2379433,529.77 117.0611453,31.2379587,533.31 117.061246,31.237938,537.14 117.061295,31.2380217,540.69 117.0613617,31.2381,545.51 117.0614678,31.2381247,550.15 117.0614678,31.2381247,550.15 117.0614678,31.2381247,550.15 117.0614678,31.2381247,550.15 117.0614678,31.2381247,550.15 117.0614678,31.2381247,550.15 117.0614678,31.2381247,550.15 117.0614678,31.2381247,550.15 117.0614678,31.2381247,550.15 117.0614678,31.2381247,550.15 117.0614678,31.2381247,550.15 117.0614678,31.2381247,550.15 117.0614678,31.2381247,550.15 117.0614678,31.2381247,550.15 117.0614678,31.2381247,550.15 117.0614678,31.2381247,550.15 117.0614678,31.2381247,550.15 117.0614678,31.2381247,550.15 117.0615717,31.238175,554.22 117.0615717,31.238175,554.22 117.0616467,31.23826,554.6 117.0617231,31.2383267,553.65 117.0617727,31.2384313,549.93 117.0618454,31.238525,544.28 117.0618908,31.2386303,540.25 117.0619433,31.2387245,537.69 117.0620309,31.2387851,535.28 117.0620865,31.2388624,532.41 117.0621124,31.2389239,528.62 117.0621783,31.2389798,525.82 117.0622146,31.2390722,523.49 117.062254,31.2391636,518.89 117.0622905,31.2392544,513.69 117.0622825,31.2393529,509.31 117.0622662,31.2394601,506.55 117.0622557,31.2395661,505.84 117.0622557,31.2395661,505.84 117.0622557,31.2395661,505.84 117.0622557,31.2395661,505.84 117.0622557,31.2395661,505.84 117.0622557,31.2395661,505.84 117.0622557,31.2395661,505.84 117.0622557,31.2395661,505.84 117.0623083,31.2397367,508.92 117.0623083,31.2397367,508.92 117.0623672,31.2398356,512.78 117.0623695,31.2399492,514.47 117.0623591,31.2400611,515.6 117.0623924,31.2401504,516.59 117.0624215,31.2402446,517.58 117.0624507,31.2403364,519.14 117.0624082,31.2404264,520.28 117.0623394,31.2405059,521.62 117.0623912,31.2405442,524.67 117.0623912,31.2405442,524.67 117.0623912,31.2405442,524.67 117.0623912,31.2405442,524.67 117.06254,31.240515,526.92 117.06254,31.240515,526.92 117.06264,31.2405483,527.73 117.0626892,31.240576,525.09 117.0627745,31.2406104,523.5 117.0627391,31.2406783,520.36 117.0627624,31.2407593,516.51 117.0628205,31.2408521,511.13 117.0628489,31.2409524,505.39 117.0629122,31.2410301,499.8 117.0629676,31.2410507,495.93 117.0629676,31.2410507,495.93 117.0630235,31.2411124,494.76 117.0630235,31.2411124,494.76 117.0630618,31.2411938,493.96 117.0631058,31.2412769,493.03 117.0631058,31.2412769,493.03 117.063149,31.2413619,491.04 117.063149,31.2413619,491.04 117.0631833,31.2414505,487.88 117.0632558,31.2415236,484.53 117.0632814,31.2416156,480.56 117.0632706,31.2417165,479.24 117.063248,31.2418135,478.19 117.0632128,31.2419133,476.73 117.0632314,31.2420076,475.77 117.0632753,31.2421083,474.75 117.0632839,31.2422016,474.21 117.0632596,31.2422906,473.43 117.0633129,31.2423695,474.28 117.0634029,31.2424351,476.78 117.063433,31.242533,481.35 117.0634214,31.2426311,486.49 117.0634034,31.2427245,489.33 117.0634035,31.2428293,490.48 117.0634073,31.2429269,490.96 117.0634073,31.2430212,492.31 117.0634409,31.2431106,493.51 117.0634568,31.2432097,495.23 117.0634795,31.2433064,497.15 117.0634795,31.2433064,497.15 117.0634795,31.2433064,497.15 117.0634795,31.2433064,497.15 117.0634795,31.2433064,497.15 117.0634795,31.2433064,497.15 117.0634795,31.2433064,497.15 117.0634795,31.2433064,497.15 117.063465,31.2434083,499.71 117.063465,31.2434083,499.71 117.0633883,31.243475,503.49 117.0633883,31.243475,503.49 117.0632933,31.2435318,505.04 117.0632933,31.2435318,505.04 117.0631874,31.2435573,504.38 117.0631318,31.2436255,500.99 117.0630662,31.243694,496.86 117.0630287,31.2437789,492.28 117.0630287,31.2437789,492.28 117.0631631,31.2436655,488.2 117.0631631,31.2436655,488.2 117.0632494,31.2435699,489.53 117.0632494,31.2435699,489.53 117.0633459,31.2434966,492.06 117.0633459,31.2434966,492.06 117.0634356,31.243419,494.79 117.0635383,31.2433858,498.66 117.0636426,31.243402,501.26 117.0637526,31.2434479,501.32 117.0638703,31.2434997,500.49 117.0639939,31.2435337,499.59 117.0641101,31.2435814,499.34 117.0642241,31.2436214,499.02 117.0643499,31.243649,498.67 117.0644312,31.2437171,498.55 117.064507,31.2437968,498.92 117.0645954,31.2438715,499.73 117.0646423,31.2439201,499.37 117.0646423,31.2439201,499.37 117.0647167,31.2439661,499.51 117.0647167,31.2439661,499.51 117.0647771,31.2439847,499.72 117.0648459,31.2440392,500.19 117.0649421,31.2440761,499.16 117.0650446,31.2441181,495.91 117.0651627,31.2441324,493.11 117.0652892,31.2441503,489.96 117.0654109,31.2441409,486.88 117.0654109,31.2441409,486.88 117.0655677,31.244082,484.31 117.0655677,31.244082,484.31 117.0655936,31.2440044,478.89 117.0656962,31.2440046,474.12 117.0658043,31.24399,469.94 117.0659132,31.2439851,464.89 117.0660097,31.243923,460.46 117.0661034,31.2438567,456.78 117.0661836,31.2437728,453.91 117.0662744,31.2437756,451.11 117.0663723,31.2438118,449.34 117.0664878,31.243824,447.69 117.0665904,31.2438611,446.02 117.0666909,31.2439229,443.82 117.0667807,31.2439869,441.31 117.0668429,31.2440683,438.51 117.0669346,31.2441171,435.41 117.0670025,31.2441987,432.48 117.0670775,31.2442807,429.99 117.0671647,31.2443451,428.45 117.0672678,31.24437,426.36 117.0673849,31.2444022,422.42 117.0673849,31.2444022,422.42 117.0673849,31.2444022,422.42 117.0673849,31.2444022,422.42 117.0674717,31.2444583,418.8 117.0674717,31.2444583,418.8 117.0675783,31.2444867,417.34 117.0676878,31.2445488,417.62 117.0677888,31.2445964,418.0 117.0678696,31.2446635,417.7 117.0679396,31.2447337,415.98 117.0680168,31.2448017,414.87 117.0681305,31.2448279,414.71 117.0682554,31.2448161,415.22 117.0683712,31.24479,414.52 117.0684847,31.2447945,413.7 117.0685906,31.244839,413.01 117.0686988,31.2448551,411.76 117.0688082,31.2448522,410.18 117.0689244,31.2448414,408.0 117.0690405,31.244849,406.28 117.0691461,31.2448744,406.89 117.0692541,31.2448782,408.61 117.0693696,31.2448655,410.33 117.0694817,31.2448799,412.77 117.0695972,31.244884,414.59 117.069704,31.2449148,417.26 117.069704,31.2449148,417.26 117.0697648,31.2449894,421.49 117.0697648,31.2449894,421.49 117.069858,31.2450196,425.41 117.069957,31.2450668,429.06 117.0700453,31.2450722,432.82 117.0700453,31.2450722,432.82 117.0700453,31.2450722,432.82 117.0700453,31.2450722,432.82 117.0700453,31.2450722,432.82 117.0700453,31.2450722,432.82 117.0700453,31.2450722,432.82 117.0700453,31.2450722,432.82 117.0700453,31.2450722,432.82 117.0700453,31.2450722,432.82 117.0701417,31.2450133,435.13 117.0701417,31.2450133,435.13 117.07025,31.245005,435.98 117.0703612,31.2450023,437.15 117.070478,31.24498,439.49 117.070584,31.2449492,441.86 117.0707047,31.2449282,442.95 117.0708237,31.2449155,444.05 117.0709326,31.2448683,445.36 117.0710276,31.2448079,446.58 117.0711118,31.2447445,447.58 117.0711967,31.2446777,450.51 117.071298,31.2446345,454.77 117.071298,31.2446345,454.77 117.0714096,31.244632,459.21 117.0714096,31.244632,459.21 117.0715244,31.2446233,463.29 117.0716333,31.2446373,467.21 117.0717405,31.2446321,472.67 117.0718509,31.2446432,476.77 117.0718509,31.2446432,476.77 117.0718509,31.2446432,476.77 117.0718509,31.2446432,476.77 117.0718509,31.2446432,476.77 117.0718509,31.2446432,476.77 117.0719867,31.2446233,481.43 117.0719867,31.2446233,481.43 117.0721133,31.24462,485.59 117.0722414,31.2446435,488.6 117.0723646,31.2446639,490.97 117.0725,31.2446736,494.34 117.0726138,31.2446603,497.5 117.0727203,31.2446315,499.52 117.0728388,31.2446321,500.89 117.0729489,31.2446376,501.93 117.0730531,31.2446529,502.22 117.0730531,31.2446529,502.22 117.0731518,31.2446925,501.35 117.0731518,31.2446925,501.35 117.0732578,31.2447312,498.66 117.0733657,31.2447402,496.23 117.0734831,31.2447488,494.62 117.0736049,31.2447546,493.97 117.0737141,31.2447325,494.24 117.0738192,31.2446981,495.77 117.0739246,31.2446611,497.38 117.0740305,31.244641,499.58 117.0741368,31.2446431,503.72 117.0742458,31.2446616,506.94 117.0743346,31.2447211,511.44 117.0744321,31.2447751,515.34 117.0745351,31.2448328,519.84 117.0746489,31.2448591,524.72 117.0747702,31.2448492,526.61 117.0748897,31.2448224,526.6 117.074999,31.2447907,525.44 117.0751143,31.2447984,525.29 117.0752146,31.2447732,526.46 117.0753205,31.2447621,528.89 117.0754218,31.2447347,531.82 117.0754218,31.2447347,531.82 117.0754414,31.2446586,535.98 117.0754414,31.2446586,535.98 117.0754063,31.2445593,540.03 117.0754063,31.2445593,540.03 117.0754063,31.2445593,540.03 117.0754063,31.2445593,540.03 117.0754783,31.2445283,545.65 117.0754783,31.2445283,545.65 117.0755917,31.244535,551.27 117.0757064,31.2445092,556.27 117.0758175,31.2444983,559.68 117.0759388,31.2445182,559.3 117.0760526,31.2445404,557.58 117.076172,31.2445431,557.33 117.0762823,31.2445264,558.91 117.0763983,31.24454,561.31 117.0765067,31.2445683,563.33 117.0765981,31.2446164,567.53 117.0766878,31.2446783,572.47 117.0766866,31.2447671,576.18 117.0766866,31.2447671,576.18 117.0765883,31.24486,579.59 117.0765883,31.24486,579.59 117.0766817,31.2449133,581.49 117.0767609,31.2449765,584.37 117.0768093,31.2450634,583.95 117.076833,31.2451626,581.95 117.0768276,31.2452631,579.69 117.0768363,31.2453575,576.56 117.0768419,31.2454489,573.65 117.0768419,31.2454489,573.65 117.0769561,31.2456271,571.65 117.0769561,31.2456271,571.65 117.0770453,31.2456898,570.21 117.0771272,31.2457551,568.53 117.0772192,31.2458102,566.92 117.0773118,31.2458734,565.37 117.0773459,31.2459567,564.09 117.0773745,31.2460474,563.75 117.0773589,31.2461497,562.7 117.077349,31.2462502,560.59 117.0773484,31.2463439,557.76 117.0773484,31.2463439,557.76 117.077295,31.2464209,553.43 117.077295,31.2464209,553.43 117.077295,31.2464209,553.43 117.0772553,31.2465206,546.75 117.0772553,31.2465206,546.75 117.0772553,31.2465206,546.75 117.0772283,31.246615,540.49 117.0772283,31.246615,540.49 117.0772283,31.246615,540.49 117.0772283,31.246615,540.49 117.0772283,31.246615,540.49 117.0772333,31.24671,536.92 117.0772333,31.24671,536.92 117.07727,31.2468017,534.25 117.0772799,31.2468087,533.45 117.0772799,31.2468087,533.45 117.0772799,31.2468087,533.45 117.0772799,31.2468087,533.45 117.0772799,31.2468087,533.45 117.0772799,31.2468087,533.45 117.0772233,31.24671,533.04 117.0772233,31.24671,533.04 117.0772233,31.24671,533.04 117.0772233,31.24671,533.04 117.0772233,31.24671,533.04 117.0772233,31.24671,533.04 117.0772233,31.24671,533.04 117.0772233,31.24671,533.04 117.0772233,31.24671,533.04 117.0772533,31.2468333,533.84 117.0772533,31.2468333,533.84 117.07726,31.2469267,533.95 117.0772159,31.2470158,533.11 117.0771602,31.247108,531.69 117.0771308,31.2471986,529.76 117.0771281,31.2473,527.24 117.0770897,31.2473877,523.44 117.0770466,31.2474987,518.86 117.0769853,31.2476062,512.86 117.0769219,31.247695,507.58 117.0768855,31.2477892,503.16 117.0768524,31.2478937,500.38 117.0768118,31.2479946,499.7 117.0767741,31.2480887,500.39 117.0767851,31.248179,502.16 117.0767899,31.248277,503.94 117.0767935,31.2483795,504.35 117.0767454,31.2484671,502.39 117.0767155,31.2485427,499.04 117.0767155,31.2485427,499.04 117.076681,31.2486307,495.71 117.076681,31.2486307,495.71 117.0766615,31.2487293,492.7 117.0766615,31.2487293,492.7 117.0766579,31.2488342,488.74 117.0766579,31.2488342,488.74 117.0766495,31.2489356,485.67 117.0766306,31.2490338,482.63 117.0766326,31.2491357,481.33 117.0766427,31.2492303,483.29 117.0766572,31.2493232,486.39 117.0766987,31.2494172,489.84 117.0767293,31.2495155,492.83 117.0767064,31.2496092,494.02 117.0766812,31.2497023,493.41 117.0766678,31.2497941,492.98 117.0766202,31.249883,492.51 117.0765641,31.2499673,491.99 117.0765269,31.2500588,490.96 117.076532,31.2501509,490.12 117.0765409,31.2502479,489.94 117.0765401,31.2503479,490.35 117.0765529,31.2504411,491.58 117.0765555,31.250534,493.57 117.0765823,31.2506358,496.38 117.0766029,31.2507421,498.8 117.0766151,31.250841,500.52 117.0766287,31.2509503,500.25 117.076637,31.25105,499.5 117.0766546,31.2511468,499.2 117.0766422,31.2512516,499.28 117.0766372,31.2513584,500.62 117.0766715,31.2514607,501.95 117.0767118,31.2515572,502.53 117.076741,31.2516518,502.0 117.0767723,31.2517486,502.34 117.0767992,31.2518502,502.15 117.0768294,31.2519461,501.57 117.0768471,31.2520447,500.25 117.0768702,31.2521445,499.33 117.0768809,31.2522546,498.76 117.076832,31.2523509,500.75 117.0767595,31.2524316,502.11 117.0767296,31.2525382,502.28 117.0766471,31.2526141,502.42 117.0765648,31.2526842,501.68 117.0764701,31.2527522,501.47 117.0763684,31.2527915,501.61 117.0763182,31.2528786,501.39 117.076328,31.2529788,501.44 117.0763876,31.253066,501.64 117.076435,31.2531617,503.9 117.0764817,31.2532617,501.28 117.0765382,31.2533546,494.79 117.0765476,31.2534553,490.58 117.0765699,31.2535484,486.03 117.0766019,31.2536473,482.62 117.0766467,31.2537386,480.2 117.0767322,31.2538045,478.35 117.0768142,31.2538689,476.61 117.0768999,31.2539242,475.57 117.0769756,31.2540023,475.41 117.0770355,31.2540946,476.35 117.0770911,31.2541889,477.36 117.0771547,31.2542715,478.58 117.0772282,31.2543479,478.81 117.0772815,31.2544435,477.73 117.0773331,31.2545328,477.16 117.0773874,31.2546203,476.87 117.0774558,31.2546958,475.81 117.0775394,31.2547607,474.64 117.0776316,31.2548274,472.65 117.0777158,31.254897,470.09 117.0777846,31.2549718,468.11 117.0778615,31.2550423,467.12 117.0779458,31.2551147,466.29 117.0780315,31.2551854,464.88 117.0781223,31.2552467,463.38 117.0782097,31.2553121,462.06 117.0782791,31.2553983,460.53 117.0783545,31.2554747,459.87 117.0784454,31.2555439,459.71 117.0785285,31.2556066,460.27 117.0786142,31.2556662,461.44 117.0787172,31.2557125,462.71 117.0788138,31.2557708,463.61 117.0789134,31.2558332,463.61 117.0790189,31.2558907,464.29 117.0791099,31.2559448,465.46 117.0792066,31.2559878,468.19 117.0792932,31.2560483,470.6 117.079365,31.2561208,472.88 117.0794243,31.2562061,474.22 117.0794777,31.2562899,474.6 117.0795364,31.2563721,475.63 117.0796044,31.256443,477.25 117.0796859,31.2565135,480.5 117.0797884,31.2565704,482.99 117.0798912,31.2566328,484.5 117.0799776,31.256698,485.66 117.0800758,31.2567619,486.58 117.0801487,31.2568328,486.46 117.0801487,31.2568328,486.46 117.0801667,31.256945,488.16 117.0801667,31.256945,488.16 117.08021,31.25703,489.98 117.0802392,31.2570614,492.14 117.0802392,31.2570614,492.14 117.0802981,31.2571348,497.11 117.0802981,31.2571348,497.11 117.0803675,31.2572122,499.82 117.0804324,31.2572981,502.22 117.0804324,31.2572981,502.22 117.080487,31.2573852,506.13 117.080487,31.2573852,506.13 117.0805274,31.2574718,512.82 117.0805274,31.2574718,512.82 117.0805968,31.2575415,518.11 117.0805968,31.2575415,518.11 117.0805968,31.2575415,518.11 117.0806965,31.2575696,522.4 117.0806965,31.2575696,522.4 117.0807837,31.257631,526.92 117.0808615,31.2577109,530.35 117.0809529,31.257786,533.47 117.0810033,31.2578706,535.85 117.0810033,31.2578706,535.85 117.0809954,31.2579608,537.12 117.0809954,31.2579608,537.12 117.0809795,31.2580636,537.88 117.0809573,31.2581628,537.2 117.0809531,31.2582634,536.3 117.0809508,31.2583678,534.02 117.0809243,31.2584747,532.89 117.0808674,31.2585646,531.13 117.0808233,31.2586567,530.17 117.0807811,31.2587466,530.79 117.0807811,31.2587466,530.79 117.0807702,31.2588385,534.06 117.0807702,31.2588385,534.06 117.0807973,31.2589277,536.87 117.0808491,31.2590171,539.42 117.0809258,31.2590943,541.95 117.0810099,31.2591671,543.39 117.0810938,31.2592415,543.78 117.081177,31.259307,542.63 117.0812338,31.2593859,541.02 117.0812892,31.2594627,539.25 117.0813679,31.2595296,538.11 117.0814507,31.2595903,537.46 117.0815279,31.2596567,537.35 117.0816274,31.2597195,538.02 117.0817237,31.2597811,538.57 117.0817875,31.2598599,538.19 117.0818627,31.2599389,537.16 117.0819312,31.2600221,536.06 117.081976,31.260119,535.73 117.0820214,31.2602191,534.9 117.0820686,31.2603168,534.3 117.082111,31.2604043,534.21 117.0821769,31.2604902,534.59 117.0822832,31.2605335,536.88 117.0823945,31.2605689,539.12 117.0823945,31.2605689,539.12 117.082445,31.260645,542.04 117.082445,31.260645,542.04 117.082445,31.260645,542.04 117.0825233,31.2607233,543.4 117.0825233,31.2607233,543.4 117.082644,31.2607227,545.77 117.0827477,31.2607595,548.23 117.0828463,31.2608139,551.66 117.0829492,31.2608459,555.29 117.0829877,31.2608536,558.0 117.0829877,31.2608536,558.0 117.0830762,31.2608819,559.29 117.0830762,31.2608819,559.29 117.0831653,31.2609433,559.64 117.0832436,31.2610153,558.59 117.0832436,31.2610153,558.59 117.08335,31.2610333,557.18 117.08335,31.2610333,557.18 117.0834717,31.261055,559.08 117.0835792,31.2610823,559.39 117.0835068,31.2610604,557.67 117.0833742,31.2610383,554.93 117.0832505,31.2609936,555.13 117.0831494,31.260927,557.74 117.083042,31.260868,560.18 117.0829358,31.2608254,561.43 117.0828283,31.2607845,561.72 117.0827184,31.2607388,561.54 117.0826153,31.260701,559.76 117.082505,31.2606937,557.5 117.0824206,31.2606357,555.18 117.082351,31.2605574,552.56 117.0822617,31.260511,549.35 117.0821663,31.2604621,546.32 117.0820814,31.2603915,543.9 117.0820247,31.2602978,542.18 117.0819942,31.2602004,540.04 117.0819715,31.2601487,537.66 117.0819715,31.2601487,537.66 117.0820033,31.2602024,536.13 117.0820033,31.2602024,536.13 117.0820033,31.2602024,536.13 117.0820532,31.2603053,534.82 117.0820532,31.2603053,534.82 117.0821172,31.260412,535.03 117.0821172,31.260412,535.03 117.082282,31.260547,536.09 117.082282,31.260547,536.09 117.0823923,31.2605932,538.5 117.0824675,31.2606618,540.05 117.0825442,31.2607257,542.39 117.0826501,31.2607306,544.98 117.0827444,31.2607715,547.61 117.082837,31.2608199,551.61 117.0829463,31.2608444,555.3 117.0830542,31.2608822,558.31 117.0831521,31.2609345,559.25 117.083242,31.2609996,560.09 117.0833395,31.2610395,560.78 117.0834453,31.2610516,559.67 117.0835516,31.2610869,557.02 117.0836613,31.2610861,555.16 117.0837707,31.261097,552.64 117.0838809,31.2611391,549.74 117.0839887,31.2611704,546.45 117.0839887,31.2611704,546.45 117.0840943,31.2611986,542.39 117.0840943,31.2611986,542.39 117.0842078,31.2612206,538.48 117.0843132,31.2612528,535.3 117.0844228,31.2612666,532.38 117.0845153,31.2613146,529.46 117.0845928,31.2613785,526.04 117.084682,31.2614354,522.32 117.0847754,31.2614856,517.71 117.0848404,31.2615568,512.93 117.0849186,31.2616256,509.13 117.0850093,31.2616863,505.89 117.0850546,31.2617735,502.37 117.0851239,31.2618469,499.11 117.0852179,31.2619064,495.84 117.0853082,31.2619646,492.68 117.0853082,31.2619646,492.68 117.0854405,31.2620062,488.95 117.0854405,31.2620062,488.95 117.0855224,31.2620213,484.84 117.0856181,31.2620659,482.8 117.0857233,31.262119,479.88 117.0858181,31.2621863,476.27 117.0858181,31.2621863,476.27 117.085925,31.2622183,473.53 117.085925,31.2622183,473.53 117.0860183,31.26226,473.73 117.0861088,31.2623087,475.01 117.0862143,31.262351,474.79 117.0863094,31.2623962,475.78 117.0863094,31.2623962,475.78 117.086404,31.2624402,479.36 117.086404,31.2624402,479.36 117.0865075,31.2624961,485.44 117.0865954,31.2625678,489.47 117.0866986,31.2626057,493.35 117.0868205,31.2625937,497.12 117.0869438,31.2625735,499.86 117.0870587,31.2625462,500.61 117.087171,31.2625448,500.39 117.0872712,31.2625119,499.49 117.0873872,31.2624907,498.68 117.0874997,31.2624764,496.79 117.0876079,31.2624598,494.73 117.0877145,31.2624369,491.54 117.087827,31.2624318,487.73 117.0879268,31.2623834,484.97 117.0879955,31.2623046,482.27 117.0880446,31.2622129,479.79 117.0881224,31.2621467,479.28 117.0882178,31.262087,480.06 117.0883042,31.2620294,481.67 117.0883798,31.2619533,483.32 117.0884576,31.2618837,483.78 117.0885367,31.2618162,483.62 117.0885977,31.2617295,481.93 117.0886433,31.2616369,477.88 117.0887118,31.2615556,472.68 117.088755,31.2614619,466.92 117.088826,31.2613697,461.15 117.088887,31.2612812,455.49 117.0889409,31.2611867,450.68 117.0889947,31.2610963,446.64 117.0889825,31.2610388,442.97 117.0890279,31.2609772,440.83 117.0891181,31.2609371,440.47 117.0891984,31.2608767,438.59 117.0891984,31.2608767,438.59 117.0892745,31.2608022,435.67 117.0892745,31.2608022,435.67 117.0893606,31.2607404,431.85 117.0894236,31.2606554,427.57 117.0895025,31.2605917,424.75 117.0895506,31.2605094,421.93 117.0895857,31.2604235,419.16 117.0896426,31.2603483,415.27 117.0896926,31.2602613,411.06 117.089731,31.2601648,407.04 117.0897754,31.2600664,404.22 117.0898163,31.2599783,402.11 117.0898223,31.2598881,400.12 117.0898582,31.2598069,397.66 117.0898997,31.2597189,393.68 117.0899739,31.2596518,391.32 117.0900344,31.2595735,388.95 117.0900991,31.2594989,386.43 117.0901424,31.2594094,383.97 117.0901549,31.2593067,382.04 117.0901784,31.2592124,381.04 117.0901943,31.2591198,380.07 117.0902343,31.2590293,378.88 117.0902863,31.2589444,377.77 117.0903343,31.2588527,376.66 117.0903834,31.2587657,374.83 117.0904713,31.2587106,372.15 117.0905556,31.2586457,368.43 117.0906438,31.2585641,365.49 117.0907174,31.258486,362.14 117.0907286,31.2583974,359.03 117.0907286,31.2583974,359.03 117.090616,31.2583326,356.0 117.090616,31.2583326,356.0 117.0905606,31.2582371,352.17 117.0905763,31.258147,349.78 117.0906632,31.2580988,346.69 117.0907805,31.2580764,342.65 117.0909084,31.2580737,337.98 117.0909084,31.2580737,337.98 117.0909084,31.2580737,337.98 117.0909084,31.2580737,337.98 117.0910383,31.25802,333.0 117.0910383,31.25802,333.0 117.0911617,31.2580333,326.93 117.0912765,31.2580396,321.67 117.0913603,31.2579919,317.0 117.0913603,31.2579919,317.0 117.0914582,31.2579825,312.18 117.0914582,31.2579825,312.18 117.0915484,31.2579385,307.89 117.0916535,31.2579026,304.28 117.0916535,31.2579026,304.28 117.0917697,31.2579053,298.95 117.0917697,31.2579053,298.95 117.0918818,31.2579125,294.16 117.0919942,31.2579207,289.49 117.0921013,31.257908,285.88 117.0922114,31.2578931,281.72 117.0923127,31.2578633,278.18 117.0924121,31.2578285,273.97 117.0924121,31.2578285,273.97 117.0925137,31.2577917,270.72 117.0925137,31.2577917,270.72 117.092609,31.2577488,266.97 117.0927095,31.2576992,261.99 117.092796,31.2576428,257.26 117.0928636,31.2575671,251.99 117.0928636,31.2575671,251.99 117.092975,31.257495,247.13 117.092975,31.257495,247.13 117.0930517,31.25743,241.14 117.0931509,31.2574003,235.7 117.0932554,31.2573742,231.57 117.0932554,31.2573742,231.57 117.0933183,31.2573,227.8 117.0933183,31.2573,227.8 117.0933983,31.257235,223.58 117.0934953,31.257194,220.92 117.0936183,31.2572189,217.47 117.0937246,31.2572032,212.8 117.0938113,31.2571468,208.11 117.0938113,31.2571468,208.11 117.0938957,31.2570817,205.44 117.0938957,31.2570817,205.44 117.0939554,31.2571271,203.74 117.0940517,31.2571707,199.98 117.0941644,31.257127,195.09 117.0942795,31.257089,189.76 117.0943902,31.2570588,185.26 117.0944796,31.2570969,179.99 117.0945885,31.2571026,176.77 117.0946781,31.2570542,174.41 117.094735,31.2569684,172.69 117.0947657,31.2568743,171.19 117.0947929,31.2567782,169.77 117.0948777,31.2567264,168.06 117.0949876,31.2567121,163.99 117.0951069,31.2567124,159.65 117.095222,31.2567388,154.47 117.0953449,31.2567435,149.84 117.0954662,31.2567628,147.07 117.0955672,31.256737,146.65 117.0956655,31.2566963,146.84 117.095745,31.2566233,148.07 117.0958256,31.2565417,149.81 117.0959082,31.2564672,152.3 117.0959983,31.2564022,154.36 117.0960939,31.2563589,156.01 117.0961938,31.2563096,157.77 117.0962848,31.256258,158.43 117.0963732,31.2562002,157.64 117.0964611,31.2561288,154.91 117.0965464,31.2560653,151.9 117.0966485,31.2560381,149.36 117.0967708,31.2560356,147.61 117.0968871,31.25602,146.58 117.0969846,31.2559647,145.3 117.0970661,31.2558806,144.18 117.0971325,31.2558003,144.15 117.0972084,31.2557178,144.6 117.0972842,31.2556431,144.3 117.0973616,31.2555658,144.0 117.0974585,31.2555037,143.48 117.0974585,31.2555037,143.48 117.0975638,31.2554673,143.45 117.0975638,31.2554673,143.45 117.0976823,31.2554371,143.47 117.0977283,31.2554362,143.1 117.0978015,31.2554032,141.98 117.0978192,31.2553939,140.48 117.0978807,31.2553524,139.29 117.0979664,31.2553007,138.6 117.0980827,31.2552664,138.9 117.0980827,31.2552664,138.9 117.0980971,31.2551897,139.85 117.0980971,31.2551897,139.85 117.0981631,31.255126,140.95 117.0982446,31.2550629,140.15 117.0983237,31.2549904,137.08 117.0984158,31.2549322,133.09 117.0985234,31.2548925,130.6 117.0986382,31.2548452,129.35 117.098703,31.2547701,128.3 117.0987446,31.254667,127.87 117.0987673,31.2545627,127.41 117.0988081,31.2544627,126.59 117.0988791,31.254373,125.99 117.0989501,31.2542988,126.17 117.0990171,31.2542174,125.92 117.0991093,31.2541412,125.05 117.0991392,31.2540892,126.71 117.0991392,31.2540892,126.71 117.0992136,31.2540281,129.03 117.0992136,31.2540281,129.03 117.0992995,31.2539623,130.05 117.0993747,31.2538793,128.44 117.0994549,31.2537852,126.23 117.0995305,31.2536892,125.53 117.0995542,31.2535888,125.09 117.0995601,31.2534811,123.84 117.0995438,31.2533788,122.1 117.099538,31.2532844,120.04 117.0995424,31.2531853,117.91 117.0995576,31.2530817,116.32 117.0995891,31.2529902,115.45 117.0996322,31.2528984,114.22 117.0997007,31.2528098,113.65 117.0997698,31.2527145,115.09 117.0998307,31.2526253,116.9 117.0998825,31.2525385,116.9 117.0999095,31.2524498,115.61 117.0998403,31.2523965,113.89 117.0997912,31.2524187,111.87 117.0998271,31.2523814,110.38 117.0999024,31.2523047,110.17 117.0999948,31.2522253,110.23 117.1000681,31.2521399,110.56 117.1001089,31.2520487,111.27 117.1001572,31.251949,111.71 117.1002073,31.2518421,111.66 117.1002796,31.2517685,110.65 117.1003602,31.2517005,109.29 117.1004326,31.2516332,108.22 117.1004546,31.2516139,108.0 117.1005332,31.2515553,108.69 117.1006052,31.2514718,109.72 117.1006743,31.2513936,109.46 117.1007493,31.2513203,108.27 117.1008151,31.2512469,106.73 117.1008747,31.2511672,105.43 117.1009448,31.2510727,103.7 117.1009992,31.250977,100.64 117.1010025,31.250873,99.76 117.1009765,31.2507754,99.22 117.100938,31.2506821,99.68 117.1008932,31.2505955,100.68 117.1008773,31.2505036,102.58 117.1008773,31.2505036,102.58 117.1008416,31.250306,104.74 117.1008416,31.250306,104.74 117.1008105,31.2502036,105.07 117.1007901,31.2501073,104.65 117.1007468,31.2500174,104.5 117.100656,31.2499746,104.72 117.1005339,31.2499537,103.46 117.1004099,31.2499418,101.41 117.1002948,31.2499353,99.17 117.100175,31.2499353,98.15 117.1000488,31.2499288,97.61 117.0999159,31.2499263,96.79 117.09979,31.2499377,96.45 117.0996785,31.2499538,97.68 117.0995598,31.2499682,98.72 117.099439,31.2499824,98.67 117.0993235,31.2499675,98.51 117.0991989,31.2499856,101.0 117.0990933,31.2500323,104.23 117.0989911,31.2500722,106.06 117.098887,31.2501175,105.86 117.0987814,31.2501453,104.16 117.0986588,31.2501722,102.76 117.0985312,31.2501906,102.3 117.098419,31.2502001,101.7 117.0983144,31.2501819,101.23 117.0982096,31.2501631,101.39 117.0981017,31.2501437,102.68 117.0979734,31.2501225,104.2 117.0978515,31.2500876,104.76 117.097733,31.2500492,104.78 117.097631,31.2500069,105.04 117.0975275,31.2499701,105.76 117.0974112,31.2499246,105.39 117.0973099,31.2498621,105.44 117.0972158,31.2497852,104.43 117.0971137,31.2497193,101.92 117.0970181,31.2496575,99.63 117.0969274,31.2495873,98.54 117.0968544,31.2495139,99.08 117.0967712,31.2494398,99.87 117.0966818,31.2493745,100.53 117.0965825,31.249314,101.63 117.0964863,31.2492485,104.03 117.096403,31.2491796,105.61 117.096336,31.2491069,106.64 117.096336,31.2491069,106.64 117.0961649,31.2489696,107.31 117.0961649,31.2489696,107.31 117.0960887,31.2488954,108.42 117.0960069,31.2488336,109.19 117.0959214,31.2487667,109.49 117.0958495,31.24869,109.2 117.0957779,31.2486184,108.72 117.0956932,31.2485467,108.11 117.0956234,31.2484613,107.5 117.0955559,31.248382,107.12 117.0954886,31.2482808,107.37 117.0954235,31.2481829,107.6 117.0953615,31.2480911,108.37 117.0953129,31.2479871,109.8 117.0952477,31.2479011,111.65 117.0951929,31.2478109,113.39 117.09513,31.2477224,113.44 117.0950574,31.2476506,113.08 117.0949728,31.2475786,113.39 117.0948957,31.2475116,113.69 117.0948125,31.2474386,113.48 117.0947308,31.2473615,114.22 117.0946601,31.2472879,115.2 117.0945823,31.2472134,116.02 117.0945089,31.2471335,116.61 117.0944397,31.2470554,116.22 117.0943543,31.2469807,115.48 117.0942652,31.2469212,114.84 117.0941641,31.2468507,115.25 117.0940719,31.2467891,115.7 117.0939812,31.2467334,115.75 117.0938825,31.2467031,115.6 117.0937568,31.2467005,116.54 117.0936344,31.2467012,117.34 117.0936344,31.2467012,117.34 </coordinates>
+        </LineString>
+      </Placemark>
+    </Folder>
+  </Document>
+</kml>

@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="930" viewBox="0 0 1200 930" role="img" aria-labelledby="title desc">
+  <title id="title">牛王寨蝴蝶线沿途关键节点</title>
+  <desc id="desc">不绘制简化路线，仅列出入口、老和尚包、牛王寨、起风尖、密竹林、巢湖之源、江冲三冲、红头岭和终点九个轨迹参考节点。</desc>
+  <defs>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#183f2c" flood-opacity=".10"/></filter>
+    <symbol id="gate" viewBox="0 0 48 48"><path d="M10 39V12h28v27M16 39V19h16v20M8 39h32" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="mountain" viewBox="0 0 48 48"><path d="M5 39 19 16l7 11 5-8 12 20H5Z" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/><path d="M19 16v-7h12l-4 4 4 4H20" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/></symbol>
+    <symbol id="wind" viewBox="0 0 48 48"><path d="M7 16h24c8 0 8-10 1-10-4 0-6 2-6 5M7 25h31c8 0 8 11 0 11-4 0-6-2-6-5M7 34h16" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></symbol>
+    <symbol id="bamboo" viewBox="0 0 48 48"><path d="M17 42 20 7M29 42l-1-35M11 20l9-4M20 27l9-5M28 17l9-4M12 19c-5-5-7-1-7 2 4 2 7 1 7-2Zm9 8c-5-5-8-1-8 2 4 2 8 1 8-2Zm15-14c5-5 8-1 8 2-4 2-8 1-8-2Z" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="water" viewBox="0 0 48 48"><path d="M24 5c7 11 15 20 15 28a15 15 0 0 1-30 0c0-8 8-17 15-28Z" fill="none" stroke="currentColor" stroke-width="3"/><path d="M17 34c2 4 5 6 9 6" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></symbol>
+    <symbol id="village" viewBox="0 0 48 48"><path d="m5 23 13-11 13 11v17H5V23Zm23 5 8-7 8 7v12H28M13 40V29h9v11" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="ridge" viewBox="0 0 48 48"><path d="M4 38 14 23l7 8 9-18 14 25H4Z" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/><path d="m28 20 5 2 5-2" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></symbol>
+    <symbol id="finish" viewBox="0 0 48 48"><path d="M13 42V7m2 2h23v18H15" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M16 10h7v7h-7m14-7h7v7h-7m-7 7h7v-7h-7m7 7h7" fill="none" stroke="currentColor" stroke-width="3"/></symbol>
+  </defs>
+
+  <rect width="1200" height="930" fill="#f4f0e7"/>
+  <text x="56" y="72" fill="#183f2c" font-family="Noto Serif SC, Songti SC, serif" font-size="40" font-weight="700">牛王寨蝴蝶线 · 沿途关键节点</text>
+  <text x="58" y="108" fill="#697169" font-family="Noto Sans SC, PingFang SC, sans-serif" font-size="17">先认清沿途九个关键位置，走到哪儿、该做什么判断，一眼就能查到；导航仍以交互地图和离线GPX为准。</text>
+
+  <g transform="translate(56 148)">
+    <rect width="280" height="708" rx="24" fill="#183f2c"/>
+    <text x="28" y="48" fill="#ffffff" font-family="Noto Serif SC, Songti SC, serif" font-size="26" font-weight="700">怎么看这张图</text>
+    <text x="28" y="82" fill="#d8e6dc" font-family="Noto Sans SC, PingFang SC, sans-serif" font-size="14">节点图标只负责识别，不替代导航。</text>
+
+    <g transform="translate(28 120)" font-family="Noto Sans SC, PingFang SC, sans-serif">
+      <circle cx="18" cy="18" r="18" fill="#3bb678"/><use href="#gate" x="7" y="7" width="22" height="22" color="#fff"/>
+      <text x="50" y="15" fill="#fff" font-size="16" font-weight="700">绿色节点</text><text x="50" y="36" fill="#cfe0d4" font-size="13">入口、村道、终点</text>
+      <circle cx="18" cy="82" r="18" fill="#b84a3e"/><use href="#mountain" x="7" y="7" width="22" height="22" color="#fff" transform="translate(0 64)"/>
+      <text x="50" y="79" fill="#fff" font-size="16" font-weight="700">红色节点</text><text x="50" y="100" fill="#cfe0d4" font-size="13">山脊、乱石、密竹</text>
+      <circle cx="18" cy="146" r="18" fill="#3d7fa6"/><use href="#water" x="7" y="135" width="22" height="22" color="#fff"/>
+      <text x="50" y="143" fill="#fff" font-size="16" font-weight="700">蓝色节点</text><text x="50" y="164" fill="#cfe0d4" font-size="13">溪谷、水源（不可直饮）</text>
+      <circle cx="18" cy="210" r="18" fill="#c68e3a"/><use href="#ridge" x="7" y="199" width="22" height="22" color="#fff"/>
+      <text x="50" y="207" fill="#fff" font-size="16" font-weight="700">橙色节点</text><text x="50" y="228" fill="#cfe0d4" font-size="13">疲劳回程与下撤判断</text>
+    </g>
+
+    <line x1="28" y1="388" x2="252" y2="388" stroke="#ffffff" stroke-opacity=".18"/>
+    <g transform="translate(28 424)" font-family="Noto Sans SC, PingFang SC, sans-serif">
+      <text fill="#f1c56f" font-size="16" font-weight="700">图鉴使用底线</text>
+      <text y="38" fill="#fff" font-size="14"><tspan x="0" dy="0">① 坐标取自相应公里点附近</tspan><tspan x="0" dy="25">② 不是官方景点坐标</tspan><tspan x="0" dy="25">③ 岔路必须回看GPS轨迹</tspan><tspan x="0" dy="25">④ 溪水不直接饮用</tspan><tspan x="0" dy="25">⑤ 停车、补水、餐饮以当天为准</tspan></text>
+    </g>
+    <g transform="translate(28 610)" font-family="Noto Sans SC, PingFang SC, sans-serif">
+      <rect width="224" height="66" rx="13" fill="#ffffff" fill-opacity=".10"/>
+      <text x="16" y="27" fill="#f1c56f" font-size="14" font-weight="700">坐标系</text><text x="16" y="49" fill="#fff" font-size="14">WGS84 · 轨迹参考点</text>
+    </g>
+  </g>
+
+  <g transform="translate(364 148)" font-family="Noto Sans SC, PingFang SC, sans-serif">
+    <g transform="translate(0 0)" filter="url(#shadow)"><rect width="250" height="210" rx="20" fill="#fffdf8"/><circle cx="48" cy="50" r="27" fill="#dff1e5"/><use href="#gate" x="32" y="34" width="32" height="32" color="#2d6947"/><text x="86" y="43" fill="#183f2c" font-size="21" font-weight="700">蝴蝶线入口</text><text x="86" y="68" fill="#697169" font-size="14">08:30 · 0.0 km</text><text x="24" y="112" fill="#242923" font-size="14">31.246463, 117.093355</text><text x="24" y="142" fill="#697169" font-size="13">开离线轨迹、点名、检查头灯</text><rect x="24" y="165" width="72" height="25" rx="12" fill="#dff1e5"/><text x="60" y="183" text-anchor="middle" fill="#2d6947" font-size="12" font-weight="700">入口节点</text></g>
+    <g transform="translate(268 0)" filter="url(#shadow)"><rect width="250" height="210" rx="20" fill="#fffdf8"/><circle cx="48" cy="50" r="27" fill="#fff0df"/><use href="#ridge" x="32" y="34" width="32" height="32" color="#9a661f"/><text x="86" y="43" fill="#183f2c" font-size="21" font-weight="700">老和尚包</text><text x="86" y="68" fill="#697169" font-size="14">10:00 · 约3.2 km</text><text x="24" y="112" fill="#242923" font-size="14">31.248920, 117.069900</text><text x="24" y="142" fill="#697169" font-size="13">连续陡坡后的第一处节奏检查</text><rect x="24" y="165" width="72" height="25" rx="12" fill="#fff0df"/><text x="60" y="183" text-anchor="middle" fill="#9a661f" font-size="12" font-weight="700">中风险</text></g>
+    <g transform="translate(536 0)" filter="url(#shadow)"><rect width="250" height="210" rx="20" fill="#fffdf8"/><circle cx="48" cy="50" r="27" fill="#f9dfdc"/><use href="#mountain" x="32" y="34" width="32" height="32" color="#b84a3e"/><text x="86" y="43" fill="#183f2c" font-size="21" font-weight="700">牛王寨</text><text x="86" y="68" fill="#697169" font-size="14">12:00 · 约5.5 km</text><text x="24" y="112" fill="#242923" font-size="14">31.256419, 117.055594</text><text x="24" y="142" fill="#697169" font-size="13">主峰判断点；12:30未到就下撤</text><rect x="24" y="165" width="72" height="25" rx="12" fill="#f9dfdc"/><text x="60" y="183" text-anchor="middle" fill="#b84a3e" font-size="12" font-weight="700">高风险</text></g>
+
+    <g transform="translate(0 228)" filter="url(#shadow)"><rect width="250" height="210" rx="20" fill="#fffdf8"/><circle cx="48" cy="50" r="27" fill="#f9dfdc"/><use href="#wind" x="32" y="34" width="32" height="32" color="#b84a3e"/><text x="86" y="43" fill="#183f2c" font-size="21" font-weight="700">起风尖</text><text x="86" y="68" fill="#697169" font-size="14">14:00 · 约8.2 km</text><text x="24" y="112" fill="#242923" font-size="14">31.240880, 117.055418</text><text x="24" y="142" fill="#697169" font-size="13">暴露山脊；雾大或风强立即退</text><rect x="24" y="165" width="72" height="25" rx="12" fill="#f9dfdc"/><text x="60" y="183" text-anchor="middle" fill="#b84a3e" font-size="12" font-weight="700">高风险</text></g>
+    <g transform="translate(268 228)" filter="url(#shadow)"><rect width="250" height="210" rx="20" fill="#fffdf8"/><circle cx="48" cy="50" r="27" fill="#f9dfdc"/><use href="#bamboo" x="32" y="34" width="32" height="32" color="#b84a3e"/><text x="86" y="43" fill="#183f2c" font-size="21" font-weight="700">密竹林</text><text x="86" y="68" fill="#697169" font-size="14">约15:00 · 约9.5 km</text><text x="24" y="112" fill="#242923" font-size="14">31.242008, 117.063231</text><text x="24" y="142" fill="#697169" font-size="13">湿滑、遮挡、竹枝回弹，勿离队</text><rect x="24" y="165" width="72" height="25" rx="12" fill="#f9dfdc"/><text x="60" y="183" text-anchor="middle" fill="#b84a3e" font-size="12" font-weight="700">高风险</text></g>
+    <g transform="translate(536 228)" filter="url(#shadow)"><rect width="250" height="210" rx="20" fill="#fffdf8"/><circle cx="48" cy="50" r="27" fill="#dcebf4"/><use href="#water" x="32" y="34" width="32" height="32" color="#3d7fa6"/><text x="86" y="43" fill="#183f2c" font-size="21" font-weight="700">巢湖之源</text><text x="86" y="68" fill="#697169" font-size="14">16:00 · 约11.2 km</text><text x="24" y="112" fill="#242923" font-size="14">31.244678, 117.076688</text><text x="24" y="142" fill="#697169" font-size="13">走出竹林的检查点；溪水不直饮</text><rect x="24" y="165" width="84" height="25" rx="12" fill="#dcebf4"/><text x="66" y="183" text-anchor="middle" fill="#3d7fa6" font-size="12" font-weight="700">水源节点</text></g>
+
+    <g transform="translate(0 456)" filter="url(#shadow)"><rect width="250" height="210" rx="20" fill="#fffdf8"/><circle cx="48" cy="50" r="27" fill="#dff1e5"/><use href="#village" x="32" y="34" width="32" height="32" color="#2d6947"/><text x="86" y="43" fill="#183f2c" font-size="21" font-weight="700">江冲 / 三冲</text><text x="86" y="68" fill="#697169" font-size="14">17:00 · 约13.2 km</text><text x="24" y="112" fill="#242923" font-size="14">31.259781, 117.081724</text><text x="24" y="142" fill="#697169" font-size="13">村道休整点；不把补水当成保证</text><rect x="24" y="165" width="72" height="25" rx="12" fill="#dff1e5"/><text x="60" y="183" text-anchor="middle" fill="#2d6947" font-size="12" font-weight="700">低—中</text></g>
+    <g transform="translate(268 456)" filter="url(#shadow)"><rect width="250" height="210" rx="20" fill="#fffdf8"/><circle cx="48" cy="50" r="27" fill="#fff0df"/><use href="#ridge" x="32" y="34" width="32" height="32" color="#9a661f"/><text x="86" y="43" fill="#183f2c" font-size="21" font-weight="700">红头岭</text><text x="86" y="68" fill="#697169" font-size="14">18:00 · 约15.5 km</text><text x="24" y="112" fill="#242923" font-size="14">31.256258, 117.096285</text><text x="24" y="142" fill="#697169" font-size="13">疲劳后再爬升；天黑前取头灯</text><rect x="24" y="165" width="84" height="25" rx="12" fill="#fff0df"/><text x="66" y="183" text-anchor="middle" fill="#9a661f" font-size="12" font-weight="700">疲劳路段</text></g>
+    <g transform="translate(536 456)" filter="url(#shadow)"><rect width="250" height="210" rx="20" fill="#fffdf8"/><circle cx="48" cy="50" r="27" fill="#dff1e5"/><use href="#finish" x="32" y="34" width="32" height="32" color="#2d6947"/><text x="86" y="43" fill="#183f2c" font-size="21" font-weight="700">回到终点</text><text x="86" y="68" fill="#697169" font-size="14">18:30+ · 17.65 km</text><text x="24" y="112" fill="#242923" font-size="14">31.246701, 117.093634</text><text x="24" y="142" fill="#697169" font-size="13">闭环收尾；与起点相距约37米</text><rect x="24" y="165" width="72" height="25" rx="12" fill="#dff1e5"/><text x="60" y="183" text-anchor="middle" fill="#2d6947" font-size="12" font-weight="700">终点节点</text></g>
+  </g>
+
+  <text x="56" y="895" fill="#697169" font-family="Noto Sans SC, PingFang SC, sans-serif" font-size="14">坐标按GPX对应公里点附近提取，仅用于轨迹交叉核对；实际地名位置、通行状态和下撤条件以现场为准。</text>
+</svg>
