@@ -54,5 +54,19 @@
       if(segment&&elevation)elevation.innerHTML=`<span>累计爬升约 +${segment.ascentM} m</span><span class="down">累计下降约 ${segment.descentM} m</span>`;
     });
   </script>
+  <script>
+    const weatherPanel=document.querySelector('#weather .weather-panel');
+    if(weatherPanel){
+      weatherPanel.querySelector('.weather-head h2').textContent='晴到少云，午后体感约30℃';
+      weatherPanel.querySelector('.weather-summary').textContent='8月27日最新模型预报：9月5日牛王寨区域以晴到少云为主，白天最高约27.1℃、体感约30.4℃；当前降水量预报为0毫米，阵风峰值约31km/h。山顶和山脊可能与133米模型点不同，仍需临近出发复核。';
+      weatherPanel.querySelector('.weather-alert strong').textContent='当前首要风险：晴热闷湿＋局地突变';
+      weatherPanel.querySelector('.weather-alert span').textContent='若临近出发出现雷暴、短时强降雨、能见度下降，或山脊实测风力明显增强，应取消临崖山脊与竹林大环线。';
+      const values=['21.6–27.1℃','约30.4℃','65%–91%','0mm（当前预报）','995.5–998.1hPa','约31km/h'];
+      weatherPanel.querySelectorAll('.weather-card strong').forEach((node,index)=>node.textContent=values[index]);
+      const rows=[['晴到少云','约23.6℃ / 26.2℃','约86%','约998.1hPa','约22%','约12.3 / 27.4km/h'],['晴到少云','26.4℃ / 29.8℃','69%','997.3hPa','36%','13.0 / 29.5km/h'],['晴到少云','27.1℃ / 30.4℃','65%','996.8hPa','41%','11.9 / 30.2km/h'],['晴到少云','24.9℃ / 28.1℃','78%','997.1hPa','33%','6.5 / 31.0km/h']];
+      weatherPanel.querySelectorAll('.weather-table tbody tr').forEach((row,index)=>row.querySelectorAll('td').forEach((cell,col)=>{if(rows[index]&&rows[index][col])cell.textContent=rows[index][col]}));
+      weatherPanel.querySelector('.forecast-note').textContent='预报来源：Open-Meteo，多模型数值预报；读取于2026-08-27，距出发约9天，仅作趋势参考。日出05:49，日落18:31；地面气压为133米模型网格值，不等同于591米主峰气压。务必在9月3日晚、9月4日晚和出发前更新，并以当地气象预警为准。';
+    }
+  </script>
 </body>
 </html>
