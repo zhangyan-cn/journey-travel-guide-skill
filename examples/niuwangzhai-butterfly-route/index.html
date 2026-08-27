@@ -90,5 +90,17 @@
       drawProfile();new ResizeObserver(drawProfile).observe(document.getElementById('profile'));
     })();
   </script>
+  <script>
+    window.addEventListener('load',()=>{
+      if(window.L)return;
+      const mapNode=document.getElementById('map');
+      mapNode.style.height='auto';
+      mapNode.style.minHeight='0';
+      mapNode.innerHTML='<img src="assets/route-print.svg" alt="牛王寨蝴蝶线离线路线图与海拔剖面" style="display:block;width:100%;height:auto">';
+      document.querySelector('.profile').style.display='none';
+      document.querySelector('.controls').style.display='none';
+      document.getElementById('status').textContent='外部地图服务当前不可用，已显示由原始 GPX 生成的离线路线图与海拔剖面。';
+    });
+  </script>
 </body>
 </html>
